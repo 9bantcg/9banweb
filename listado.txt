@@ -1193,6 +1193,7 @@ Double Full Heal [ex2-86] (T, Ryo Ueda)
 -------
 Double Turbo Energy [swsh9-151] (E, Desconocido)
 [300 CUP] Inglés, Normal, Cuidada (1) (swsh9-151, yd42u0wx, yd42u0wx)
+[280 CUP] Inglés, Normal, Jugada (1) (swsh9-151, yd42u0wx, yd42u0wx)
 -------
 Dragon Elixir [sv08-172] (T, AYUMI ODASHIMA)
 [150 CUP] Inglés, Normal, Cuidada (2) (sv08-172, 3bdvx0bp, 3bdvx0bp)
@@ -1390,9 +1391,6 @@ Energy Recycler [sv10-164] (T, Toyste Beach)
 -------
 Energy Recycler [swsh5-124] (T, Toyste Beach)
 [175 CUP] Inglés, Normal, Jugada (1) (swsh5-124, lxfer9pd, lxfer9pd)
--------
-Energy Restore [pl4-86] (T, Ryo Ueda)
-[160 CUP] Inglés, Normal, Jugada (1) (pl4-86, xqcvy02g, xqcvy02g)
 -------
 Energy Retrieval [sm1-116] (T, Toyste Beach)
 [160 CUP] Inglés, Normal, Jugada (3) (sm1-116, wmun80io, wmun80io)
@@ -3169,6 +3167,9 @@ Metal Energy [sve-008] (E, Desconocido)
 -------
 Metal Energy [sve-016] (E, Desconocido)
 [75 CUP] Inglés, Normal, Cuidada (12) (sve-016, 1bceh2nu, 1bceh2nu)
+-------
+Mewtwo & Mew GX [smp-SM191] (P, sui)
+[105775 CUP] Inglés, Normal, Dañada (1) (smp-SM191, cieph0je, cieph0je)
 -------
 Milcery [me02-043] (P, Taiga Kayama)
 [200 CUP] Inglés, Reverse Holo, Cuidada (3) (me02-043, 6rtxdi4f, jmm64v01)
