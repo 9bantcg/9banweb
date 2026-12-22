@@ -5499,7 +5499,7 @@ Tera Orb [sv08-189] (T, Ayaka Yoshida)
 -------
 Terapagos [M2a-144] (P, GIDORA)
 [150 CUP] Japonés, Holo, Cuidada (2) (M2a-144, d10mshm0, rjwmggwd)
-[575 CUP] Japonés, Reverse Holo  (Love Ball), Cuidada (1) (M2a-144, d10mshm0, wjecd5gd)
+[575 CUP] Japonés, Reverse Holo  (Love Ball), Cuidada (1) (M2a-144, d10mshm0, wjecd5ge)
 -------
 Therapeutic Energy [sv02-193, SV4a-188] (E, Desconocido)
 [270 CUP] Inglés, Normal, Cuidada (4) (sv02-193, qkpbokab, qkpbokab)
