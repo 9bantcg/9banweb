@@ -936,6 +936,9 @@ Crispin [sv07-133, SV7-097] (T, GIDORA)
 Crispin [sv08.5-105] (T, GIDORA)
 [250 CUP] Inglés, Normal, Cuidada (2) (sv08.5-105, g7c1f0vy, g7c1f0vy)
 -------
+Crobat [me04-051] (P, IKEDA Saki)
+[110 CUP] Inglés, Holo, Cuidada (1) (me04-051, 808nbj8x, o26ye8j3)
+-------
 Crossceiver [swsh8-231] (T, Studio Bora Inc.)
 [150 CUP] Inglés, Normal, Cuidada (2) (swsh8-231, yxk4l7wc, yxk4l7wc)
 -------
@@ -5036,6 +5039,9 @@ Strange Timepiece [me01-128, M1S-057] (T, Toyste Beach)
 Stufful [M1S-055] (P, Shibuzoh.)
 [80 CUP] Japonés, Normal, Cuidada (2) (M1S-055, hweukzv9, hweukzv9)
 -------
+Stufful [SV6a-052] (P, ryoma uratsuka)
+[100 CUP] Japonés, Normal, Cuidada (1) (SV6a-052, c8koydgc, c8koydgc)
+-------
 Stufful [sm2-112] (P, Kouki Saitou)
 [80 CUP] Inglés, Normal, Jugada (4) (sm2-112, imy9ljjb, imy9ljjb)
 -------
@@ -6057,4 +6063,7 @@ Zisu [swsh10-159] (T, kirisAki)
 -------
 Zorua [SV6a-031] (P, Yuu Nishida)
 [140 CUP] Japonés, Normal, Cuidada (4) (SV6a-031, vyxf4f69, vyxf4f69)
+-------
+Zubat [me04-049] (P, Mékayu)
+[170 CUP] Inglés, Reverse Holo, Cuidada (1) (me04-049, lamodlvo, d809htwp)
 -------
