@@ -2442,9 +2442,6 @@ Hugh [bw7-130] (T, Yusuke Ohmura)
 Hydrapple [sv10-018] (P, Anesaki Dynamic)
 [230 CUP] Inglés, Holo, Cuidada (2) (sv10-018, tftckj5o, 4meyfh4s)
 -------
-Hydrapple ex [sv08.5-011] (P, 5ban Graphics)
-[900 CUP] Inglés, Holo, Cuidada (1) (sv08.5-011, iaj460b3, 3hng2mbu)
--------
 Hydreigon ex [sv10.5w-067] (P, 5ban Graphics)
 [600 CUP] Inglés, Holo, Cuidada (1) (sv10.5w-067, fxh5e3o4, 0ne86wnk)
 -------
@@ -4615,7 +4612,7 @@ Shaymin [sv08.5-087] (P, Amelicart)
 [750 CUP] Inglés, Reverse Holo  (Poké Ball), Cuidada (1) (sv08.5-087, 4sx0t0yx, 01up60i0)
 -------
 Shaymin [sv10-010] (P, tono)
-[260 CUP] Inglés, Normal, Cuidada (1) (sv10-010, nonl0r76, nonl0r76)
+[240 CUP] Inglés, Normal, Jugada (1) (sv10-010, nonl0r76, nonl0r76)
 -------
 Shaymin [swsh12.5-115] (P, Yukiko Baba)
 [100 CUP] Español, Normal, Cuidada (1) (swsh12.5-115, c9sijhgw, c9sijhgw)
