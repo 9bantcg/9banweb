@@ -532,9 +532,6 @@ Buizel [sv01-046] (P, Mizue)
 [150 CUP] Inglés, Reverse Holo, Jugada (1) (sv01-046, nzj0hhxy, kkti9lyy)
 [150 CUP] Inglés, Normal, Cuidada (3) (sv01-046, nzj0hhxy, nzj0hhxy)
 -------
-Bulbasaur [M1L-001] (P, HYOGONOSUKE)
-[200 CUP] Japonés, Normal, Cuidada (1) (M1L-001, zi73yf72, zi73yf72)
--------
 Buneary [me01-107, M1S-053] (P, ryoma uratsuka)
 [150 CUP] Inglés, Normal, Cuidada (3) (me01-107, uzyrq576, uzyrq576)
 [140 CUP] Japonés, Normal, Cuidada (3) (M1S-053, nn2dsbft, nn2dsbft)
@@ -677,10 +674,6 @@ Charcadet [sv04-026] (P, Mizue)
 Charcadet [sv04.5-014] (P, nagimiso)
 [75 CUP] Inglés, Normal, Cuidada (1) (sv04.5-014, tvjqxw2p, tvjqxw2p)
 [180 CUP] Inglés, Reverse Holo, Cuidada (1) (sv04.5-014, tvjqxw2p, om4zp8rl)
--------
-Charmander [me02-011, M2-011] (P, HYOGONOSUKE)
-[200 CUP] Inglés, Normal, Jugada (1) (me02-011, tnjehf6a, tnjehf6a)
-[220 CUP] Japonés, Normal, Cuidada (1) (M2-011, p62gr5tq, p62gr5tq)
 -------
 Chatot [sv05-132] (P, GOTO minori)
 [60 CUP] Inglés, Normal, Cuidada (1) (sv05-132, flukbl8b, flukbl8b)
