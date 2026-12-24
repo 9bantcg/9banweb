@@ -200,7 +200,7 @@ Area Zero Underdepths [sv07-131, SV7-102] (T, MARINA Chikazawa)
 [300 CUP] Portugués, Normal, Cuidada (1) (sv07-131, ony7g6l0, ony7g6l0)
 [320 CUP] Portugués, Normal (Player Rewards), Cuidada (1) (sv07-131, ony7g6l0, h0u73mpw)
 [200 CUP] Japonés, Normal, Cuidada (4) (SV7-102, c03x5e7j, c03x5e7j)
-[175 CUP] Coreano, Normal, Cuidada (1) (SV7-102, c03x5e7j, c03x5e7j)
+[175 CUP] Coreano, Normal, Cuidada (2) (SV7-102, c03x5e7j, c03x5e7j)
 -------
 Arezu [swsh11-153] (T, kirisAki)
 [250 CUP] Inglés, Normal, Cuidada (2) (swsh11-153, poirgp8n, poirgp8n)
