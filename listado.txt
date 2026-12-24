@@ -656,9 +656,6 @@ Ceruledge [M2-020] (P, Gemi)
 Chansey [SV1V-059] (P, sui)
 [100 CUP] Japonés, Normal, Cuidada (1) (SV1V-059, wmkk0mw3, wmkk0mw3)
 -------
-Charcadet [M2a-030] (P, Kariya)
-[125 CUP] Japonés, Normal, Cuidada (1) (M2a-030, jdwfs9sg, jdwfs9sg)
--------
 Charcadet [me02-019, M2-019] (P, Tomokazu Komiya)
 [140 CUP] Inglés, Normal, Cuidada (3) (me02-019, u5qn4kks, u5qn4kks)
 [210 CUP] Inglés, Reverse Holo, Cuidada (2) (me02-019, u5qn4kks, 45fv113w)
@@ -670,6 +667,7 @@ Charcadet [sv04-025] (P, kantaro)
 -------
 Charcadet [sv04-026] (P, Mizue)
 [160 CUP] Inglés, Reverse Holo, Cuidada (1) (sv04-026, 2ocbukov, mn9llums)
+[60 CUP] Inglés, Normal, Muy jugada (1) (sv04-026, 2ocbukov, 2ocbukov)
 -------
 Charcadet [sv04.5-014] (P, nagimiso)
 [75 CUP] Inglés, Normal, Cuidada (1) (sv04.5-014, tvjqxw2p, tvjqxw2p)
@@ -1021,6 +1019,9 @@ Darkness Energy [sve-007] (E, Desconocido)
 -------
 Darkness Energy [sve-015] (E, Desconocido)
 [75 CUP] Inglés, Normal, Cuidada (3) (sve-015, 0e2kpqdh, 0e2kpqdh)
+-------
+Darkness Energy [sve-023] (E, Desconocido)
+[680 CUP] Portugués, Reverse Holo, Jugada (3) (sve-023, 5eahb16l, 6osxlya3)
 -------
 Darmanitan [SV6-018] (P, OKUBO)
 [110 CUP] Japonés, Normal, Cuidada (1) (SV6-018, ppuuk6v5, ppuuk6v5)
@@ -2080,7 +2081,6 @@ Great Ball [xy9-100] (T, Toyste Beach)
 -------
 Great Haul Net [me04-078] (T, Toyste Beach)
 [150 CUP] Inglés, Normal, Cuidada (9) (me04-078, 25kkeg1w, 25kkeg1w)
-[230 CUP] Inglés, Reverse Holo, Cuidada (2) (me04-078, 25kkeg1w, si3ng926)
 -------
 Great Potion [sm11-198] (T, Yoshinobu Saito)
 [100 CUP] Inglés, Normal, Dañada (1) (sm11-198, nw54xioe, nw54xioe)
