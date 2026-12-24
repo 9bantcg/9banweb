@@ -590,11 +590,299 @@
             margin-bottom: 0.35rem;
         }
 
+        .card-title-row {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 0.5rem;
+            margin-bottom: 0.4rem;
+        }
+
+        .card-title-row .card-title {
+            margin-bottom: 0;
+            min-width: 0;
+            flex: 1 1 auto;
+        }
+
+        .btn-translate {
+            flex: 0 0 auto;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.3rem;
+            padding: 0.2rem 0.5rem;
+            font-size: 0.72rem;
+            font-weight: 600;
+            line-height: 1.2;
+            color: var(--text-muted);
+            background: transparent;
+            border: 1px solid var(--border);
+            border-radius: 999px;
+            cursor: pointer;
+            transition: color 0.15s, border-color 0.15s, background-color 0.15s;
+            white-space: nowrap;
+        }
+
+        .btn-translate:hover {
+            color: var(--primary);
+            border-color: var(--primary);
+            background: #eff6ff;
+        }
+
+        .btn-translate:focus-visible {
+            outline: 2px solid var(--primary);
+            outline-offset: 2px;
+        }
+
+        .btn-translate svg {
+            width: 13px;
+            height: 13px;
+            flex-shrink: 0;
+        }
+
+        .modal-card-title-row {
+            margin-bottom: 0.25rem;
+        }
+
         .card-title {
             font-weight: 700;
             font-size: 1.05rem;
             margin-bottom: 0.4rem;
             word-break: break-word;
+        }
+
+        /* ===== Modal de traducción ===== */
+        .translation-modal-box {
+            position: relative;
+            max-width: 480px;
+            width: 100%;
+            text-align: left;
+            padding: 1.25rem 1.35rem;
+            max-height: 85vh;
+            overflow-y: auto;
+        }
+
+        .translation-loading {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.6rem;
+            padding: 2rem 0.5rem;
+            color: var(--text-muted);
+            font-size: 0.92rem;
+            font-weight: 500;
+        }
+
+        .translation-error {
+            padding: 1.25rem 0.5rem;
+            color: #b91c1c;
+            font-size: 0.9rem;
+            text-align: center;
+            line-height: 1.45;
+        }
+
+        .tl-header {
+            padding-top: 1.6rem;
+            margin-bottom: 0.85rem;
+            padding-bottom: 0.7rem;
+            border-bottom: 1px solid var(--border);
+        }
+
+        .tl-badges {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 0.4rem;
+            margin-bottom: 0.45rem;
+        }
+
+        .tl-pill {
+            display: inline-flex;
+            align-items: center;
+            padding: 0.16rem 0.55rem;
+            border-radius: 999px;
+            font-size: 0.72rem;
+            font-weight: 700;
+            letter-spacing: 0.01em;
+            line-height: 1.25;
+        }
+
+        .tl-pill-category {
+            background: #e2e8f0;
+            color: #334155;
+        }
+
+        .tl-pill-energy {
+            background: #334155;
+            color: #ffffff;
+        }
+
+        .tl-pill-stadium {
+            background: #16a34a;
+            color: #ffffff;
+        }
+
+        .tl-pill-supporter {
+            background: #ea580c;
+            color: #ffffff;
+        }
+
+        .tl-pill-tool {
+            background: #581c87;
+            color: #ffffff;
+        }
+
+        .tl-pill-item {
+            background: #0ea5e9;
+            color: #ffffff;
+        }
+
+        .tl-pill-stage {
+            background: #f1f5f9;
+            color: #64748b;
+            border: 1px solid #cbd5e1;
+        }
+
+        .tl-title-row {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 0.6rem;
+            flex-wrap: wrap;
+        }
+
+        .tl-name-group {
+            display: flex;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 0.45rem;
+            min-width: 0;
+        }
+
+        .tl-card-name {
+            font-size: 1.22rem;
+            font-weight: 800;
+            color: var(--text-color);
+            line-height: 1.25;
+            word-break: break-word;
+        }
+
+        .tl-types {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.25rem;
+            flex-shrink: 0;
+        }
+
+        .tl-type-icon {
+            width: 22px;
+            height: 22px;
+            object-fit: contain;
+            display: inline-block;
+            vertical-align: middle;
+        }
+
+        .tl-evolve-from {
+            margin-top: 0.25rem;
+            font-size: 0.84rem;
+            font-style: italic;
+            color: var(--text-muted);
+        }
+
+        .tl-description {
+            display: flex;
+            flex-direction: column;
+            gap: 0.75rem;
+        }
+
+        .tl-block {
+            background: #f8fafc;
+            border: 1px solid var(--border);
+            border-radius: 10px;
+            padding: 0.7rem 0.85rem;
+        }
+
+        .tl-block-header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 0.5rem;
+            flex-wrap: wrap;
+        }
+
+        .tl-block-title-left {
+            display: inline-flex;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 0.35rem;
+            min-width: 0;
+        }
+
+        .tl-ability-type {
+            display: inline-block;
+            padding: 0.1rem 0.42rem;
+            border-radius: 6px;
+            background: #fef2f2;
+            color: #dc2626;
+            font-size: 0.74rem;
+            font-weight: 800;
+            line-height: 1.2;
+        }
+
+        .tl-attack-type {
+            display: inline-block;
+            padding: 0.1rem 0.42rem;
+            border-radius: 6px;
+            background: #e2e8f0;
+            color: #334155;
+            font-size: 0.74rem;
+            font-weight: 700;
+            line-height: 1.2;
+        }
+
+        .tl-costs {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.2rem;
+            margin-right: 0.1rem;
+        }
+
+        .tl-cost-icon {
+            width: 19px;
+            height: 19px;
+            object-fit: contain;
+            display: inline-block;
+            vertical-align: middle;
+        }
+
+        .tl-block-name {
+            font-size: 0.96rem;
+            font-weight: 700;
+            color: var(--text-color);
+        }
+
+        .tl-damage {
+            font-size: 0.98rem;
+            font-weight: 800;
+            color: var(--text-color);
+            flex-shrink: 0;
+        }
+
+        .tl-block-effect {
+            margin-top: 0.35rem;
+            font-size: 0.88rem;
+            color: #334155;
+            line-height: 1.48;
+            white-space: pre-line;
+        }
+
+        .tl-block-effect:first-child {
+            margin-top: 0;
+        }
+
+        .tl-empty {
+            color: var(--text-muted);
+            font-size: 0.88rem;
+            font-style: italic;
         }
 
         .card-details {
@@ -1465,6 +1753,13 @@
     </div>
 </div>
 
+<div id="translationModal" class="modal-overlay hidden" role="dialog" aria-modal="true" aria-label="Traducción de carta">
+    <div class="modal-box translation-modal-box">
+        <button type="button" id="translationModalClose" class="card-modal-close" aria-label="Cerrar">×</button>
+        <div id="translationModalContent" class="card-modal-content"></div>
+    </div>
+</div>
+
 <script>
     let inventory = [];
     let inventoryByKey = new Map();
@@ -1645,7 +1940,8 @@
         'italiano': 'it',
         'alemán': 'de',
         'francés': 'fr',
-		'chino (taiwan)': 'zh-tw'
+        'chino (taiwan)': 'zh-tw',
+        'chino (prc)': 'zh-cn'
     };
 
     function normalizeStr(str) {
@@ -1671,7 +1967,8 @@
             'italiano': 'it',
             'aleman': 'de',
             'frances': 'fr',
-			'chino (taiwan)': 'zh-tw'
+            'chino (taiwan)': 'zh-tw',
+            'chino (prc)': 'zh-cn'
         };
         return NORM_MAP[normKey] || 'en';
     }
@@ -1699,9 +1996,28 @@
         return `${IMAGE_BASE_URL}/${q}/${encodeURIComponent(item.code)}_${encodeURIComponent(langCode)}_${encodeURIComponent(item.id2)}.webp`;
     }
 
+    const ASIA_LANG_CODES = new Set(['ja', 'zh-tw', 'zh-cn', 'ko']);
+    const TYPE_ICON_BASE_URL = 'https://9bantcg.github.io/9banweb/graphics';
+
+    function getCardRegion(languageName) {
+        const code = getLangCode(languageName);
+        return ASIA_LANG_CODES.has(code) ? 'asia' : 'west';
+    }
+
     function buildCardTextUrl(item) {
-        if (!item || !item.id1) return null;
-        return `${TEXT_BASE_URL}/${encodeURIComponent(item.id1)}.json`;
+        if (!item || !item.code || !item.id1) return null;
+        const region = getCardRegion(item.language);
+        return `${TEXT_BASE_URL}/${region}/${encodeURIComponent(item.code)}-${encodeURIComponent(item.id1)}.json`;
+    }
+
+    function buildEnglishMetadataUrl(englishId) {
+        if (!englishId) return null;
+        return `${TEXT_BASE_URL}/english/${encodeURIComponent(String(englishId).trim())}.json`;
+    }
+
+    function buildTypeIconUrl(typeName) {
+        if (!typeName) return null;
+        return `${TYPE_ICON_BASE_URL}/type_${encodeURIComponent(String(typeName).trim().toLowerCase())}.png`;
     }
 
     function createEl(tag, className, text) {
@@ -1804,6 +2120,13 @@
     let activePhotoModalKeydown = null;
     let activePhotoModalObjectUrl = null;
     let activePhotoModalCancel = null;
+
+    const translationModal = document.getElementById('translationModal');
+    const translationModalClose = document.getElementById('translationModalClose');
+    const translationModalContent = document.getElementById('translationModalContent');
+    let activeTranslationModalKeydown = null;
+    let activeTranslationRequestId = 0;
+    const translationJsonCache = new Map();
 
     function makeKey(name, details, code, price) {
         return `${normalizeStr(name)}||${normalizeStr(details)}||${normalizeStr(code)}||${price}`;
@@ -3200,7 +3523,7 @@
         cardEl.appendChild(qualityControls);
 
         const top = createEl('div');
-        top.appendChild(createEl('div', 'card-title', item.name));
+        top.appendChild(buildCardTitleRow(item));
 
         const details = createEl('div', 'card-details');
         if (item.category) {
@@ -3425,7 +3748,7 @@
         const headerRow = createEl('div', 'no-photo-card-header');
 
         const top = createEl('div', 'no-photo-card-header-info');
-        top.appendChild(createEl('div', 'card-title', item.name));
+        top.appendChild(buildCardTitleRow(item));
 
         const details = createEl('div', 'card-details');
         if (item.category) {
@@ -3634,6 +3957,341 @@
         area.appendChild(buildCartControlsElement(activeModalItem));
     }
 
+    function buildCardTitleRow(item, extraClass) {
+        const row = createEl('div', extraClass ? `card-title-row ${extraClass}` : 'card-title-row');
+        row.appendChild(createEl('div', 'card-title', item.name));
+
+        if (item.code && item.id1) {
+            const btn = createEl('button', 'btn-translate');
+            btn.type = 'button';
+            btn.setAttribute('aria-label', `Traducir ${item.name}`);
+            btn.title = 'Ver traducción al español';
+            btn.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h6"></path><path d="M4 5h8"></path><path d="M8 5c0 4.5-1.8 7.5-4 9"></path><path d="M6.5 9.5c1 2 2.4 3.6 4.2 4.5"></path><path d="M13 19l3.5-9L20 19"></path><path d="M14.2 16h4.6"></path></svg><span>Traducir</span>';
+            btn.addEventListener('click', (e) => {
+                e.stopPropagation();
+                openTranslationModal(item);
+            });
+            row.appendChild(btn);
+        }
+
+        return row;
+    }
+
+    function hasTlValue(v) {
+        return v !== undefined && v !== null && String(v).trim() !== '';
+    }
+
+    function getTlDescriptionBlock(tl, zeroIndex) {
+        if (!tl || !tl.description) return null;
+        if (Array.isArray(tl.description)) {
+            return tl.description[zeroIndex] || null;
+        }
+        if (typeof tl.description === 'object') {
+            return tl.description[zeroIndex + 1] || tl.description[String(zeroIndex + 1)] || null;
+        }
+        return null;
+    }
+
+    function fetchJsonCached(url) {
+        if (translationJsonCache.has(url)) {
+            return Promise.resolve(translationJsonCache.get(url));
+        }
+        return fetch(url, { cache: 'no-cache' })
+            .then(res => {
+                if (!res.ok) throw new Error(`HTTP ${res.status}`);
+                return res.json();
+            })
+            .then(data => {
+                translationJsonCache.set(url, data);
+                return data;
+            });
+    }
+
+    function buildOgDescription(en, tl) {
+        const result = [];
+        let descriptionPart = 0;
+
+        if (Array.isArray(en && en.abilities)) {
+            for (let i = 0; i < en.abilities.length; i++) {
+                const ab = en.abilities[i] || {};
+                const tlBlock = getTlDescriptionBlock(tl, descriptionPart) || {};
+                const entry = {
+                    kind: 'ability',
+                    type: hasTlValue(ab.type) ? (hasTlValue(tlBlock.type) ? tlBlock.type : ab.type) : '',
+                    name: hasTlValue(ab.name) ? (hasTlValue(tlBlock.name) ? tlBlock.name : ab.name) : '',
+                    effect: hasTlValue(ab.effect) ? (hasTlValue(tlBlock.effect) ? tlBlock.effect : ab.effect) : '',
+                    damage: hasTlValue(ab.damage) ? (hasTlValue(tlBlock.damage) ? tlBlock.damage : ab.damage) : ''
+                };
+                if (entry.type || entry.name || entry.effect || entry.damage) {
+                    result.push(entry);
+                }
+                descriptionPart++;
+            }
+        }
+
+        if (Array.isArray(en && en.attacks)) {
+            for (let i = 0; i < en.attacks.length; i++) {
+                const atk = en.attacks[i] || {};
+                const tlBlock = getTlDescriptionBlock(tl, descriptionPart) || {};
+                const cost = Array.isArray(atk.cost)
+                    ? atk.cost.filter(c => hasTlValue(c)).map(c => String(c).trim().toLowerCase())
+                    : [];
+                const entry = {
+                    kind: 'attack',
+                    type: hasTlValue(atk.type) ? (hasTlValue(tlBlock.type) ? tlBlock.type : atk.type) : '',
+                    cost,
+                    name: hasTlValue(atk.name) ? (hasTlValue(tlBlock.name) ? tlBlock.name : atk.name) : '',
+                    effect: hasTlValue(atk.effect) ? (hasTlValue(tlBlock.effect) ? tlBlock.effect : atk.effect) : '',
+                    damage: hasTlValue(atk.damage) ? (hasTlValue(tlBlock.damage) ? tlBlock.damage : atk.damage) : ''
+                };
+                if (entry.type || entry.cost.length > 0 || entry.name || entry.effect || entry.damage) {
+                    result.push(entry);
+                }
+                descriptionPart++;
+            }
+        }
+
+        if (hasTlValue(en && en.effect)) {
+            const tlBlock = getTlDescriptionBlock(tl, descriptionPart) || {};
+            const effectText = hasTlValue(tlBlock.effect) ? tlBlock.effect : en.effect;
+            if (hasTlValue(effectText)) {
+                result.push({
+                    kind: 'effect',
+                    effect: effectText
+                });
+            }
+            descriptionPart++;
+        }
+
+        return result;
+    }
+
+    function createTypeIcon(typeName, className) {
+        const img = document.createElement('img');
+        img.src = buildTypeIconUrl(typeName);
+        img.alt = String(typeName);
+        img.title = String(typeName);
+        img.className = className || 'tl-type-icon';
+        img.loading = 'lazy';
+        img.addEventListener('error', () => {
+            img.style.display = 'none';
+        });
+        return img;
+    }
+
+    function getEnergyTypeLabel(energyType) {
+        const norm = String(energyType || '').trim().toLowerCase();
+        if (norm === 'special') return 'Energía especial';
+        if (norm === 'normal' || norm === 'basic') return 'Energía básica';
+        return '';
+    }
+
+    function getTrainerTypeInfo(trainerType) {
+        const norm = String(trainerType || '').trim().toLowerCase();
+        if (norm === 'stadium') return { label: 'Estadio', cls: 'tl-pill-stadium' };
+        if (norm === 'supporter') return { label: 'Partidario', cls: 'tl-pill-supporter' };
+        if (norm === 'tool') return { label: 'Herramienta', cls: 'tl-pill-tool' };
+        if (norm === 'item') return { label: 'Objeto', cls: 'tl-pill-item' };
+        return null;
+    }
+
+    function getStageLabel(stage) {
+        const norm = String(stage || '').trim().toLowerCase();
+        if (norm === 'base' || norm === 'basic') return 'Básico';
+        if (norm === 'stage1' || norm === 'stage 1') return 'Fase 1';
+        if (norm === 'stage2' || norm === 'stage 2') return 'Fase 2';
+        return '';
+    }
+
+    function resolveTranslationCategory(en, item) {
+        const raw = normalizeStr(en && en.category ? String(en.category) : '').trim();
+        if (raw === 'energy' || raw === 'energia') return 'E';
+        if (raw === 'trainer' || raw === 'entrenador') return 'T';
+        if (raw === 'pokemon') return 'P';
+        return (item && item.categoryCode) ? String(item.categoryCode).toUpperCase() : 'P';
+    }
+
+    function renderTranslationContent(container, item, en, tl) {
+        container.innerHTML = '';
+
+        const cat = resolveTranslationCategory(en, item);
+        const cardName = hasTlValue(tl && tl.name)
+            ? tl.name
+            : (hasTlValue(en && en.name) ? en.name : item.name);
+        const ogDescription = buildOgDescription(en, tl);
+
+        const header = createEl('div', 'tl-header');
+        const badges = createEl('div', 'tl-badges');
+
+        if (cat === 'E') {
+            const energyLabel = getEnergyTypeLabel(en && en.energyType);
+            if (energyLabel) {
+                badges.appendChild(createEl('span', 'tl-pill tl-pill-energy', energyLabel));
+            }
+            badges.appendChild(createEl('span', 'tl-pill tl-pill-category', 'Energía'));
+            header.appendChild(badges);
+
+            const titleRow = createEl('div', 'tl-title-row');
+            titleRow.appendChild(createEl('div', 'tl-card-name', cardName));
+            header.appendChild(titleRow);
+        } else if (cat === 'T') {
+            const trainerInfo = getTrainerTypeInfo(en && en.trainerType);
+            if (trainerInfo) {
+                badges.appendChild(createEl('span', `tl-pill ${trainerInfo.cls}`, trainerInfo.label));
+            }
+            badges.appendChild(createEl('span', 'tl-pill tl-pill-category', 'Entrenador'));
+            header.appendChild(badges);
+
+            const titleRow = createEl('div', 'tl-title-row');
+            titleRow.appendChild(createEl('div', 'tl-card-name', cardName));
+            header.appendChild(titleRow);
+        } else {
+            const stageLabel = getStageLabel(en && en.stage);
+            const titleRow = createEl('div', 'tl-title-row');
+            const nameGroup = createEl('div', 'tl-name-group');
+            if (stageLabel) {
+                nameGroup.appendChild(createEl('span', 'tl-pill tl-pill-stage', stageLabel));
+            }
+            nameGroup.appendChild(createEl('div', 'tl-card-name', cardName));
+            titleRow.appendChild(nameGroup);
+
+            if (Array.isArray(en && en.types) && en.types.length > 0) {
+                const typesWrap = createEl('div', 'tl-types');
+                en.types.forEach(t => {
+                    if (hasTlValue(t)) {
+                        typesWrap.appendChild(createTypeIcon(t, 'tl-type-icon'));
+                    }
+                });
+                titleRow.appendChild(typesWrap);
+            }
+            header.appendChild(titleRow);
+
+            if (hasTlValue(en && en.evolveFrom)) {
+                const evolveText = hasTlValue(tl && tl.evolveFrom) ? tl.evolveFrom : en.evolveFrom;
+                header.appendChild(createEl('div', 'tl-evolve-from', `Evoluciona de ${evolveText}`));
+            }
+        }
+
+        container.appendChild(header);
+
+        const descWrap = createEl('div', 'tl-description');
+        if (ogDescription.length === 0) {
+            descWrap.appendChild(createEl('div', 'tl-empty', 'Esta carta no tiene texto descriptivo disponible.'));
+        } else {
+            ogDescription.forEach(block => {
+                const blockEl = createEl('div', 'tl-block');
+
+                if (block.kind === 'ability') {
+                    if (block.type || block.name || block.damage) {
+                        const bh = createEl('div', 'tl-block-header');
+                        const left = createEl('div', 'tl-block-title-left');
+                        if (block.type) left.appendChild(createEl('span', 'tl-ability-type', block.type));
+                        if (block.name) left.appendChild(createEl('span', 'tl-block-name', block.name));
+                        bh.appendChild(left);
+                        if (block.damage) bh.appendChild(createEl('span', 'tl-damage', block.damage));
+                        blockEl.appendChild(bh);
+                    }
+                    if (block.effect) {
+                        blockEl.appendChild(createEl('div', 'tl-block-effect', block.effect));
+                    }
+                } else if (block.kind === 'attack') {
+                    if (block.type || block.cost.length > 0 || block.name || block.damage) {
+                        const bh = createEl('div', 'tl-block-header');
+                        const left = createEl('div', 'tl-block-title-left');
+                        if (block.type) left.appendChild(createEl('span', 'tl-attack-type', block.type));
+                        if (block.cost.length > 0) {
+                            const costsWrap = createEl('span', 'tl-costs');
+                            block.cost.forEach(c => {
+                                costsWrap.appendChild(createTypeIcon(c, 'tl-cost-icon'));
+                            });
+                            left.appendChild(costsWrap);
+                        }
+                        if (block.name) left.appendChild(createEl('span', 'tl-block-name', block.name));
+                        bh.appendChild(left);
+                        if (block.damage) bh.appendChild(createEl('span', 'tl-damage', block.damage));
+                        blockEl.appendChild(bh);
+                    }
+                    if (block.effect) {
+                        blockEl.appendChild(createEl('div', 'tl-block-effect', block.effect));
+                    }
+                } else if (block.kind === 'effect') {
+                    blockEl.appendChild(createEl('div', 'tl-block-effect', block.effect));
+                }
+
+                descWrap.appendChild(blockEl);
+            });
+        }
+
+        container.appendChild(descWrap);
+    }
+
+    function closeTranslationModal() {
+        if (translationModal.classList.contains('hidden')) return;
+        activeTranslationRequestId++;
+        if (activeTranslationModalKeydown) {
+            document.removeEventListener('keydown', activeTranslationModalKeydown);
+            activeTranslationModalKeydown = null;
+        }
+        translationModal.classList.add('hidden');
+        translationModalContent.innerHTML = '';
+        if (!activeModalItem && cardModal.classList.contains('hidden') && photoModal.classList.contains('hidden')) {
+            document.body.style.overflow = '';
+        }
+    }
+
+    async function openTranslationModal(item) {
+        const tlUrl = buildCardTextUrl(item);
+        if (!tlUrl) {
+            showMessageModal('No se encontraron los datos necesarios para cargar la traducción de esta carta.', 'Traducción no disponible');
+            return;
+        }
+
+        const requestId = ++activeTranslationRequestId;
+        translationModal.classList.remove('hidden');
+        document.body.style.overflow = 'hidden';
+
+        translationModalContent.innerHTML = '';
+        const loading = createEl('div', 'translation-loading');
+        const spinner = createEl('span', 'quality-spinner', '');
+        spinner.setAttribute('aria-hidden', 'true');
+        loading.appendChild(spinner);
+        loading.appendChild(createEl('span', '', 'Cargando traducción…'));
+        translationModalContent.appendChild(loading);
+
+        if (activeTranslationModalKeydown) {
+            document.removeEventListener('keydown', activeTranslationModalKeydown);
+        }
+        activeTranslationModalKeydown = (e) => {
+            if (e.key === 'Escape') closeTranslationModal();
+        };
+        document.addEventListener('keydown', activeTranslationModalKeydown);
+        translationModalClose.focus({ preventScroll: true });
+
+        try {
+            const region = getCardRegion(item.language);
+            const tl = await fetchJsonCached(tlUrl);
+            if (requestId !== activeTranslationRequestId) return;
+
+            const englishId = (region === 'asia')
+                ? (tl && (tl.CrossRegionID || tl.crossRegionId))
+                : item.code;
+
+            if (!hasTlValue(englishId)) {
+                throw new Error('Falta CrossRegionID en la traducción asiática.');
+            }
+
+            const enUrl = buildEnglishMetadataUrl(englishId);
+            const en = await fetchJsonCached(enUrl);
+            if (requestId !== activeTranslationRequestId) return;
+
+            renderTranslationContent(translationModalContent, item, en, tl);
+        } catch (err) {
+            if (requestId !== activeTranslationRequestId) return;
+            translationModalContent.innerHTML = '';
+            translationModalContent.appendChild(createEl('div', 'translation-error', 'No se pudo cargar la traducción de esta carta. Comprueba tu conexión o intenta más tarde.'));
+        }
+    }
+
     function openCardModal(item) {
         closeCardModal({ skipHistoryBack: true });
 
@@ -3691,7 +4349,7 @@
 
         cardModalContent.appendChild(imageArea);
 
-        cardModalContent.appendChild(createEl('div', 'card-title modal-card-title', item.name));
+        cardModalContent.appendChild(buildCardTitleRow(item, 'modal-card-title-row'));
 
         const detailsRow = createEl('div', 'card-details modal-card-details');
         if (item.category) {
@@ -4270,6 +4928,12 @@
             return;
         }
 
+        if (!translationModal.classList.contains('hidden')) {
+            closeTranslationModal();
+            armExitGuard();
+            return;
+        }
+
         if (!photoModal.classList.contains('hidden')) {
             closePhotoModal();
             armExitGuard();
@@ -4514,6 +5178,11 @@
     photoModalClose.addEventListener('click', closePhotoModal);
     photoModal.addEventListener('click', (e) => {
         if (e.target === photoModal) closePhotoModal();
+    });
+
+    translationModalClose.addEventListener('click', closeTranslationModal);
+    translationModal.addEventListener('click', (e) => {
+        if (e.target === translationModal) closeTranslationModal();
     });
 </script>
 
