@@ -219,9 +219,6 @@ Ariados [xy7-6] (P, Hajime Kusajima)
 Armaldo [S12-050] (P, Souichirou Gunjima)
 [190 CUP] Japonés, Normal, Cuidada (1) (S12-050, laib1p8q, laib1p8q)
 -------
-Armarouge ex [SV4K-015] (P, takuyoa)
-[650 CUP] Japonés, Holo, Cuidada (1) (SV4K-015, iakaadpu, 812t0v6m)
--------
 Aroma Lady [swsh7-141] (T, Megumi Mizutani)
 [150 CUP] Inglés, Normal, Cuidada (1) (swsh7-141, 88uhyms7, 88uhyms7)
 -------
@@ -3106,7 +3103,7 @@ Mega Turbo [xy6-86] (T, Toyste Beach)
 [260 CUP] Inglés, Normal, Cuidada (1) (xy6-86, 3lf0zqw1, 3lf0zqw1)
 -------
 Mega Zygarde ex [me03-047] (P, takuyoa)
-[680 CUP] Inglés, Holo, Cuidada (3) (me03-047, xc9hl816, mxh3ez0y)
+[680 CUP] Inglés, Holo, Cuidada (2) (me03-047, xc9hl816, mxh3ez0y)
 -------
 Mela [sv04-167] (T, kirisAki)
 [150 CUP] Inglés, Normal, Cuidada (1) (sv04-167, t0086fa4, t0086fa4)
