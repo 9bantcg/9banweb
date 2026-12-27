@@ -500,6 +500,7 @@ Budew [me02.5-016] (P, Yoriyuki Ikegami)
 -------
 Budew [sv08.5-004] (P, Yoriyuki Ikegami)
 [270 CUP] Inglés, Normal, Cuidada (6) (sv08.5-004, fmj0cvc7, fmj0cvc7)
+[250 CUP] Inglés, Normal, Jugada (2) (sv08.5-004, fmj0cvc7, fmj0cvc7)
 -------
 Bug Catcher [swsh8-226] (T, Yuu Nishida)
 [170 CUP] Inglés, Reverse Holo, Jugada (1) (swsh8-226, biftj6ft, 4cz0nm5o)
@@ -1217,6 +1218,9 @@ Ducklett [sv06-139, SV6-088] (P, Shibuzoh.)
 -------
 Dudunsparce [sv02-157] (P, Mina Nakai)
 [150 CUP] Inglés, Normal, Cuidada (2) (sv02-157, sszjp4qa, sszjp4qa)
+-------
+Dudunsparce ex [sv09-121] (P, 5ban Graphics)
+[1100 CUP] Inglés, Holo, Cuidada (1) (sv09-121, b05d5on8, 4a8mtsa0)
 -------
 Dugtrio [sv03-104] (P, Nelnal)
 [220 CUP] Inglés, Reverse Holo, Jugada (1) (sv03-104, 0z8tsera, kig3ets6)
@@ -3039,9 +3043,6 @@ Medical Energy [sv04-182, SV3a-062] (E, Desconocido)
 Mega Abomasnow ex [me01-036] (P, 5ban Graphics)
 [840 CUP] Inglés, Holo, Cuidada (2) (me01-036, z6cjxzd1, wgnlpuxc)
 -------
-Mega Abomasnow ex [me01-157] (P, 5ban Graphics)
-[2000 CUP] Inglés, Holo, Cuidada (1) (me01-157, vehgstf2, avmpv2h6)
--------
 Mega Camerupt ex [me01-022] (P, 5ban Graphics)
 [640 CUP] Inglés, Holo, Cuidada (2) (me01-022, xsu0ggmi, f8jvubht)
 -------
@@ -3307,6 +3308,13 @@ Mudsdale [SV5K-038] (P, Naoyo Kimura)
 -------
 Mudsdale [sv10-108] (P, Uta)
 [230 CUP] Inglés, Reverse Holo, Jugada (1) (sv10-108, jgz4v28t, 3610ip5s)
+-------
+Munkidori [sv06-095] (P, kodama)
+[320 CUP] Inglés, Holo, Jugada (1) (sv06-095, vtp0rqlc, o0eya4gl)
+[300 CUP] Inglés, Cosmos Holo (Trick or Trade), Dañada (1) (sv06-095, vtp0rqlc, jdt1z6zl)
+-------
+Munkidori [sv08.5-044] (P, kodama)
+[350 CUP] Inglés, Holo, Cuidada (1) (sv08.5-044, klbtce9d, 2lds9aan)
 -------
 Munna [sm11-88] (P, Shibuzoh.)
 [3000 CUP] Inglés, Normal, Jugada (1) (sm11-88, k0m003h9, k0m003h9)
@@ -5492,7 +5500,9 @@ Timer Ball [sm1-134] (T, Toyste Beach)
 [230 CUP] Inglés, Normal, Cuidada (4) (sm1-134, 6igis06p, 6igis06p)
 [175 CUP] Inglés, Normal, Muy jugada (2) (sm1-134, 6igis06p, 6igis06p)
 -------
-Ting-Lu [SV5a-047] (P, Anesaki Dynamic)
+Ting-Lu [sv06-110, SV5a-047] (P, Anesaki Dynamic)
+[210 CUP] Inglés, Holo, Jugada (1) (sv06-110, 5017sssx, mso9ssrm)
+[275 CUP] Inglés, Reverse Holo, Jugada (1) (sv06-110, 5017sssx, 5z844f8x)
 [180 CUP] Japonés, Holo, Cuidada (1) (SV5a-047, sbab253h, tnqy61wl)
 -------
 Tinkatink [SV1a-040] (P, Mizue)
@@ -5709,6 +5719,9 @@ Ultra Ball [sv04.5-091] (T, Ayaka Yoshida)
 Ultra Ball [swsh12.5-146] (T, Amelicart)
 [330 CUP] Inglés, Normal, Cuidada (26) (swsh12.5-146, rlx9ut1w, rlx9ut1w)
 [375 CUP] Español, Normal, Cuidada (1) (swsh12.5-146, rlx9ut1w, rlx9ut1w)
+-------
+Ultra Ball [swsh9-150] (T, sadaji)
+[275 CUP] Inglés, Normal, Cuidada (1) (swsh9-150, 9ncpsevb, 9ncpsevb)
 -------
 Unfezant [sv05-135] (P, Anesaki Dynamic)
 [120 CUP] Inglés, Normal, Cuidada (1) (sv05-135, 33l295xr, 33l295xr)
@@ -5978,6 +5991,9 @@ Yungoos [SV1a-062] (P, saino misaki)
 Yungoos [swsh12.5-117] (P, Oswaldo KATO)
 [60 CUP] Inglés, Normal, Cuidada (1) (swsh12.5-117, wi6kx78l, wi6kx78l)
 [60 CUP] Español, Normal, Cuidada (1) (swsh12.5-117, wi6kx78l, wi6kx78l)
+-------
+Yveltal [sv06.5-035] (P, SIE NANAHARA)
+[125 CUP] Inglés, Normal, Jugada (1) (sv06.5-035, l412pnc8, l412pnc8)
 -------
 Zamazenta [sv10-146] (P, Mitsuhiro Arita)
 [175 CUP] Inglés, Holo, Cuidada (1) (sv10-146, 2wsauz7z, otqez9qh)
