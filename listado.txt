@@ -2426,7 +2426,6 @@ Hydreigon ex [sv10.5w-067] (P, 5ban Graphics)
 -------
 Ignition Energy [sv10.5w-086] (E, Desconocido)
 [375 CUP] Inglés, Normal, Cuidada (2) (sv10.5w-086, n6h073zw, n6h073zw)
-[325 CUP] Portugués, Normal, Jugada (1) (sv10.5w-086, n6h073zw, n6h073zw)
 -------
 Illumise [30th-004] (P, Shibuzoh.)
 [190 CUP] Inglés, Holo (30º Aniversario), Cuidada (1) (30th-004, qgs5sarf, ybt2r1xo)
@@ -4572,9 +4571,6 @@ Shaymin [sv08.5-087] (P, Amelicart)
 [70 CUP] Inglés, Normal, Cuidada (1) (sv08.5-087, 4sx0t0yx, 4sx0t0yx)
 [750 CUP] Inglés, Reverse Holo  (Poké Ball), Cuidada (1) (sv08.5-087, 4sx0t0yx, 01up60i0)
 -------
-Shaymin [sv10-010] (P, tono)
-[240 CUP] Inglés, Normal, Jugada (1) (sv10-010, nonl0r76, nonl0r76)
--------
 Shaymin [swsh12.5-115] (P, Yukiko Baba)
 [100 CUP] Español, Normal, Cuidada (1) (swsh12.5-115, c9sijhgw, c9sijhgw)
 -------
@@ -5285,7 +5281,6 @@ Team Rocket's Factory [me02.5-203] (T, imoniii)
 [300 CUP] Inglés, Normal, Cuidada (3) (me02.5-203, nnhfrhy1, nnhfrhy1)
 -------
 Team Rocket's Factory [sv10-173, SV10-097] (T, imoniii)
-[320 CUP] Portugués, Reverse Holo, Cuidada (1) (sv10-173, qbqmec2w, fymlsg50)
 [300 CUP] Inglés, Normal, Cuidada (2) (sv10-173, qbqmec2w, qbqmec2w)
 [280 CUP] Portugués, Normal, Cuidada (2) (sv10-173, qbqmec2w, qbqmec2w)
 [250 CUP] Japonés, Normal, Cuidada (3) (SV10-097, cukfcbrk, cukfcbrk)
@@ -5445,9 +5440,6 @@ Teddiursa [swsh7-126] (P, Mizue)
 Teddiursa [xy8-121] (P, sui)
 [200 CUP] Inglés, Normal, Jugada (1) (xy8-121, xxh0qtle, xxh0qtle)
 [180 CUP] Portugués, Normal, Jugada (1) (xy8-121, xxh0qtle, xxh0qtle)
--------
-Telepathic Psychic Energy [M3-079] (E, Desconocido)
-[350 CUP] Japonés, Normal, Cuidada (1) (M3-079, duoznpdk, duoznpdk)
 -------
 Telescopic Sight [swsh4-160] (T, Toyste Beach)
 [120 CUP] Inglés, Normal, Cuidada (2) (swsh4-160, x12nrsa6, x12nrsa6)
