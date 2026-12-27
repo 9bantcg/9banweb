@@ -2957,6 +2957,9 @@ Magcargo [xy1-21] (P, kawayoo)
 Magcargo ex [sv06-029] (P, PLANETA Mochizuki)
 [600 CUP] Inglés, Holo, Cuidada (1) (sv06-029, 4o0rdyak, 4mac8d02)
 -------
+Magikarp [PMCG1-031] (P, Mitsuhiro Arita)
+[9400 CUP] Japonés, Normal, Cuidada (1) (PMCG1-031, 108ntty1, 108ntty1)
+-------
 Magmar [sm11-21] (P, Hiroki Asanuma)
 [125 CUP] Inglés, Normal, Jugada (1) (sm11-21, df4tsr2e, df4tsr2e)
 -------
@@ -3804,6 +3807,9 @@ Pidgeot Spirit Link [xy12-81] (T, 5ban Graphics)
 -------
 Pidove [xy6-78] (P, kirisAki)
 [100 CUP] Portugués, Normal, Cuidada (2) (xy6-78, h417v4y0, h417v4y0)
+-------
+Pikachu [PMCG1-035] (P, Mitsuhiro Arita)
+[19775 CUP] Japonés, Normal, Jugada (1) (PMCG1-035, cbbpyp7r, cbbpyp7r)
 -------
 Pikachu [sv02-062] (P, OKACHEKE)
 [240 CUP] Inglés, Normal, Cuidada (1) (sv02-062, eb55xd04, eb55xd04)
