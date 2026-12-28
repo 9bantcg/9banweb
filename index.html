@@ -1617,15 +1617,82 @@
             z-index: 1;
         }
 
+        .app-banner-icon-wrap {
+            position: relative;
+            width: 76px;
+            height: 76px;
+            flex: 0 0 76px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
         .app-banner-icon {
-            width: 68px;
-            height: 68px;
-            border-radius: 16px;
-            flex: 0 0 68px;
+            width: 66px;
+            height: 66px;
+            border-radius: 15px;
             object-fit: cover;
             box-shadow: 0 8px 20px rgba(0, 0, 0, 0.35);
-            border: 2px solid rgba(255, 255, 255, 0.25);
+            border: 2px solid rgba(255, 255, 255, 0.22);
             background: #0f172a;
+            display: block;
+            position: relative;
+            z-index: 1;
+            transition: transform 0.2s ease;
+        }
+
+        .app-banner-icon-wrap.is-downloading .app-banner-icon {
+            transform: scale(0.95);
+        }
+
+        .app-banner-progress-svg {
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            z-index: 2;
+            pointer-events: none;
+            opacity: 0;
+            transition: opacity 0.2s ease;
+        }
+
+        .app-banner-icon-wrap.is-downloading .app-banner-progress-svg,
+        .app-banner-icon-wrap.is-done .app-banner-progress-svg {
+            opacity: 1;
+        }
+
+        .app-banner-progress-track {
+            fill: none;
+            stroke: rgba(255, 255, 255, 0.22);
+            stroke-width: 3.5;
+        }
+
+        .app-banner-progress-bar {
+            fill: none;
+            stroke: #fb7185;
+            stroke-width: 3.5;
+            stroke-linecap: round;
+            stroke-dasharray: 100;
+            stroke-dashoffset: 100;
+            transition: stroke-dashoffset 0.14s linear, stroke 0.25s ease;
+            filter: drop-shadow(0 0 5px rgba(251, 113, 133, 0.75));
+        }
+
+        .app-banner-icon-wrap.is-done .app-banner-progress-bar {
+            stroke: #4ade80;
+            filter: drop-shadow(0 0 6px rgba(74, 222, 128, 0.8));
+        }
+
+        @keyframes appBannerRingIndeterminate {
+            0% { stroke-dashoffset: 100; }
+            50% { stroke-dashoffset: 25; }
+            100% { stroke-dashoffset: -100; }
+        }
+
+        .app-banner-icon-wrap.is-indeterminate .app-banner-progress-bar {
+            stroke-dasharray: 28 72;
+            animation: appBannerRingIndeterminate 1.4s linear infinite;
+            transition: none;
         }
 
         .app-banner-copy {
@@ -1736,11 +1803,15 @@
                 gap: 0.9rem;
                 margin-top: 1.75rem;
             }
+            .app-banner-icon-wrap {
+                width: 66px;
+                height: 66px;
+                flex-basis: 66px;
+            }
             .app-banner-icon {
-                width: 58px;
-                height: 58px;
-                flex-basis: 58px;
-                border-radius: 14px;
+                width: 56px;
+                height: 56px;
+                border-radius: 13px;
             }
             .app-banner-title {
                 font-size: 1.02rem;
@@ -1859,7 +1930,13 @@
 
     <aside class="app-download-banner" id="appDownloadBanner" aria-label="Descargar aplicación 9番 para Android">
         <div class="app-banner-left">
-            <img class="app-banner-icon" src="data:image/webp;base64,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" alt="Icono de la app 9番 para Android" width="68" height="68">
+            <div class="app-banner-icon-wrap" id="appBannerIconWrap" aria-hidden="true">
+                <svg class="app-banner-progress-svg" viewBox="0 0 76 76" aria-hidden="true">
+                    <rect class="app-banner-progress-track" x="2" y="2" width="72" height="72" rx="18" ry="18" pathLength="100"></rect>
+                    <rect class="app-banner-progress-bar" id="appBannerProgressBar" x="2" y="2" width="72" height="72" rx="18" ry="18" pathLength="100"></rect>
+                </svg>
+                <img class="app-banner-icon" src="data:image/webp;base64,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" alt="Icono de la app 9番 para Android" width="66" height="66">
+            </div>
             <div class="app-banner-copy">
                 <span class="app-banner-eyebrow">App para Android</span>
                 <h2 class="app-banner-title">¡Instala la app oficial de 9番!</h2>
@@ -5390,25 +5467,137 @@
     }
 
     const appDownloadBanner = document.getElementById('appDownloadBanner');
+    const appBannerIconWrap = document.getElementById('appBannerIconWrap');
+    const appBannerProgressBar = document.getElementById('appBannerProgressBar');
     const onlineAppLink = document.getElementById('onlineAppLink');
+    let apkResetTimer = null;
+
+    function formatFileSize(bytes) {
+        if (!Number.isFinite(bytes) || bytes < 0) return '0 B';
+        if (bytes < 1024) return `${Math.round(bytes)} B`;
+        if (bytes < 1024 * 1024) return `${(bytes / 1024).toFixed(0)} KB`;
+        return `${(bytes / (1024 * 1024)).toFixed(1)} MB`;
+    }
+
+    function setApkProgressUI(received, total) {
+        if (total > 0) {
+            const pct = Math.max(0, Math.min(100, (received / total) * 100));
+            if (appBannerIconWrap) {
+                appBannerIconWrap.classList.remove('is-indeterminate');
+                appBannerIconWrap.classList.add('is-downloading');
+            }
+            if (appBannerProgressBar) {
+                appBannerProgressBar.style.strokeDashoffset = String(100 - pct);
+            }
+            if (downloadApkBtnLabel) {
+                downloadApkBtnLabel.textContent = `${formatFileSize(received)} / ${formatFileSize(total)}`;
+            }
+        } else {
+            if (appBannerIconWrap) {
+                appBannerIconWrap.classList.add('is-downloading', 'is-indeterminate');
+            }
+            if (downloadApkBtnLabel) {
+                downloadApkBtnLabel.textContent = received > 0
+                    ? `Bajando ${formatFileSize(received)}…`
+                    : 'Descargando…';
+            }
+        }
+    }
+
+    function resetApkProgressUI(completed) {
+        if (apkResetTimer) {
+            clearTimeout(apkResetTimer);
+            apkResetTimer = null;
+        }
+        if (completed) {
+            if (appBannerIconWrap) {
+                appBannerIconWrap.classList.remove('is-downloading', 'is-indeterminate');
+                appBannerIconWrap.classList.add('is-done');
+            }
+            if (appBannerProgressBar) {
+                appBannerProgressBar.style.strokeDashoffset = '0';
+            }
+            if (downloadApkBtnLabel) downloadApkBtnLabel.textContent = '¡Descargado!';
+            apkResetTimer = setTimeout(() => {
+                if (appBannerIconWrap) {
+                    appBannerIconWrap.classList.remove('is-done');
+                }
+                if (appBannerProgressBar) {
+                    appBannerProgressBar.style.strokeDashoffset = '100';
+                }
+                if (downloadApkBtnLabel && !apkDownloading) {
+                    downloadApkBtnLabel.textContent = 'Descargar APK';
+                }
+                apkResetTimer = null;
+            }, 1400);
+        } else {
+            if (appBannerIconWrap) {
+                appBannerIconWrap.classList.remove('is-downloading', 'is-indeterminate', 'is-done');
+            }
+            if (appBannerProgressBar) {
+                appBannerProgressBar.style.strokeDashoffset = '100';
+            }
+            if (downloadApkBtnLabel) downloadApkBtnLabel.textContent = 'Descargar APK';
+        }
+    }
 
     async function triggerApkDownload() {
         if (apkDownloading) return;
+
+        if (apkResetTimer) {
+            clearTimeout(apkResetTimer);
+            apkResetTimer = null;
+        }
 
         apkDownloading = true;
         if (downloadApkBtn) {
             downloadApkBtn.setAttribute('aria-busy', 'true');
             downloadApkBtn.style.pointerEvents = 'none';
-            downloadApkBtn.style.opacity = '0.78';
+            downloadApkBtn.style.opacity = '0.88';
         }
-        if (downloadApkBtnLabel) downloadApkBtnLabel.textContent = 'Descargando…';
+        if (appBannerIconWrap) {
+            appBannerIconWrap.classList.remove('is-done', 'is-indeterminate');
+            appBannerIconWrap.classList.add('is-downloading');
+        }
+        if (appBannerProgressBar) {
+            appBannerProgressBar.style.strokeDashoffset = '100';
+        }
+        if (downloadApkBtnLabel) downloadApkBtnLabel.textContent = 'Conectando…';
 
         const filename = generateApkFilename();
+        let completed = false;
 
         try {
             const response = await fetch(APK_DOWNLOAD_URL, { cache: 'no-store' });
             if (!response.ok) throw new Error(`HTTP ${response.status}`);
-            const blob = await response.blob();
+
+            const contentLengthHeader = response.headers.get('Content-Length');
+            const totalBytes = contentLengthHeader ? parseInt(contentLengthHeader, 10) : 0;
+
+            let blob;
+            if (response.body && typeof response.body.getReader === 'function') {
+                const reader = response.body.getReader();
+                const chunks = [];
+                let receivedBytes = 0;
+
+                setApkProgressUI(0, totalBytes);
+
+                while (true) {
+                    const { done, value } = await reader.read();
+                    if (done) break;
+                    if (value) {
+                        chunks.push(value);
+                        receivedBytes += value.byteLength;
+                        setApkProgressUI(receivedBytes, totalBytes);
+                    }
+                }
+                const mimeType = response.headers.get('Content-Type') || 'application/vnd.android.package-archive';
+                blob = new Blob(chunks, { type: mimeType });
+            } else {
+                setApkProgressUI(0, 0);
+                blob = await response.blob();
+            }
+
             const blobUrl = URL.createObjectURL(blob);
             const a = document.createElement('a');
             a.href = blobUrl;
@@ -5417,6 +5606,7 @@
             a.click();
             document.body.removeChild(a);
             setTimeout(() => URL.revokeObjectURL(blobUrl), 2000);
+            completed = true;
         } catch (error) {
             // Respaldo directo si fetch falla (p. ej. restricción CORS o sin acceso en fetch)
             const fallbackLink = document.createElement('a');
@@ -5434,7 +5624,7 @@
                 downloadApkBtn.style.pointerEvents = '';
                 downloadApkBtn.style.opacity = '';
             }
-            if (downloadApkBtnLabel) downloadApkBtnLabel.textContent = 'Descargar APK';
+            resetApkProgressUI(completed);
         }
     }
 
