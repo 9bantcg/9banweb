@@ -1,1 +1,1 @@
-- Ahora puedes cambiar entre "Modo diurno" y "Modo nocturno"
+- Arreglos en el "Modo Nocturno"
