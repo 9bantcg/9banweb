@@ -1,1 +1,1 @@
-- Ahora puedes cambiar entre "Modo diurno" y "Modo nocturno"
+- Cambios en los cuadros de diálogo
