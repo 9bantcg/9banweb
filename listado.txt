@@ -5641,9 +5641,6 @@ Treasure Energy [swsh7-165] (E, Desconocido)
 [350 CUP] Inglés, Reverse Holo, Jugada (1) (swsh7-165, f0ex1cr7, 2wpq2oo0)
 [275 CUP] Inglés, Normal, Cuidada (1) (swsh7-165, f0ex1cr7, f0ex1cr7)
 -------
-Treasure Tracker [sv08.5-131] (T, inose yukie)
-[500 CUP] Inglés, Normal, Cuidada (1) (sv08.5-131, 85tz0dhj, 85tz0dhj)
--------
 Tremendous Bomb [me05-082] (T, inose yukie)
 [150 CUP] Inglés, Normal, Cuidada (1) (me05-082, k8ol16h3, k8ol16h3)
 -------
