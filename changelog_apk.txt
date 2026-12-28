@@ -1,2 +1,1 @@
-- Ahora el programa detectará actualizaciones
-- Optimizadas las descargas
+- Ajustes al cálculo aproximado de descargas
