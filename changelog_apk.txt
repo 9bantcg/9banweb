@@ -1,0 +1,2 @@
+- Ahora el programa detectará actualizaciones
+- Optimizadas las descargas
