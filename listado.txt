@@ -3085,37 +3085,6 @@ Misty's Determination [xy9-104] (T, Ken Sugimori)
 [150 CUP] Inglés, Normal, Jugada (2) (xy9-104, a7cb0yax, a7cb0yax)
 [150 CUP] Español, Normal, Cuidada (1) (xy9-104, a7cb0yax, a7cb0yax)
 -------
-Misty's Gyarados [sv10-049, SV9a-026] (P, GOSSAN)
-[520 CUP] Portugués, Reverse Holo, Cuidada (1) (sv10-049, f31fda5i, risntoyt)
-[340 CUP] Portugués, Holo, Cuidada (2) (sv10-049, f31fda5i, cyoj8h89)
-[350 CUP] Inglés, Holo, Cuidada (1) (sv10-049, f31fda5i, cyoj8h89)
-[210 CUP] Coreano, Holo, Jugada (1) (SV9a-026, dtgsiddr, 1bbksjn2)
--------
-Misty's Lapras [sv10-050] (P, En Morikura)
-[225 CUP] Portugués, Normal, Jugada (2) (sv10-050, pbvzaa8l, pbvzaa8l)
-[340 CUP] Portugués, Reverse Holo, Cuidada (1) (sv10-050, pbvzaa8l, rqc6v15f)
-[250 CUP] Inglés, Normal, Cuidada (1) (sv10-050, pbvzaa8l, pbvzaa8l)
--------
-Misty's Magikarp [sv10-048, SV9a-025] (P, Shimaris Yukichi)
-[180 CUP] Portugués, Normal, Cuidada (3) (sv10-048, sbwdvn90, sbwdvn90)
-[160 CUP] Portugués, Normal, Jugada (1) (sv10-048, sbwdvn90, sbwdvn90)
-[110 CUP] Japonés, Normal, Cuidada (2) (SV9a-025, ypa0ufj2, ypa0ufj2)
--------
-Misty's Psyduck [sv10-045, SV9a-022] (P, Yuu Nishida)
-[320 CUP] Portugués, Normal, Cuidada (2) (sv10-045, 8pj25aqw, 8pj25aqw)
-[200 CUP] Japonés, Normal, Cuidada (1) (SV9a-022, mqofv7o4, mqofv7o4)
-[175 CUP] Coreano, Normal, Cuidada (1) (SV9a-022, mqofv7o4, mqofv7o4)
--------
-Misty's Starmie [sv10-047, SV9a-024] (P, Natsumi Yoshida)
-[135 CUP] Inglés, Normal, Cuidada (2) (sv10-047, fp4qdxea, fp4qdxea)
-[125 CUP] Portugués, Normal, Cuidada (3) (sv10-047, fp4qdxea, fp4qdxea)
-[125 CUP] Japonés, Normal, Cuidada (1) (SV9a-024, sr92z3s0, sr92z3s0)
--------
-Misty's Staryu [sv10-046, SV9a-023] (P, Shinya Komatsu)
-[140 CUP] Inglés, Normal, Jugada (2) (sv10-046, t2aq28ry, t2aq28ry)
-[80 CUP] Japonés, Normal, Jugada (1) (SV9a-023, 8vv0e9p2, 8vv0e9p2)
-[60 CUP] Coreano, Normal, Jugada (1) (SV9a-023, 8vv0e9p2, 8vv0e9p2)
--------
 Misty’s Determination [sm115-62] (T, Megumi Mizutani)
 [300 CUP] Inglés, Normal, Cuidada (7) (sm115-62, 2hvixcwl, 2hvixcwl)
 -------
@@ -3249,9 +3218,6 @@ Nemona [sv04.5-082] (T, Sanosuke Sakuma)
 -------
 Nemona's Backpack [sv04.5-083] (T, AYUMI ODASHIMA)
 [140 CUP] Español, Normal, Jugada (1) (sv04.5-083, 9ff0lm84, 9ff0lm84)
--------
-Night Stretcher [sv06.5-061] (T, Toyste Beach)
-[320 CUP] Inglés, Normal, Jugada (1) (sv06.5-061, mvxrm8hl, mvxrm8hl)
 -------
 Night Teleporter [pl3-138] (T, Ryota Saito)
 [150 CUP] Inglés, Normal, Jugada (1) (pl3-138, bo050gfl, bo050gfl)
