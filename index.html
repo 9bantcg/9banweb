@@ -2400,8 +2400,8 @@
     let activeTranslationRequestId = 0;
     const translationJsonCache = new Map();
 
-    function makeKey(name, details, code, price) {
-        return `${normalizeStr(name)}||${normalizeStr(details)}||${normalizeStr(code)}||${price}`;
+    function makeKey(name, details, code, price, id2 = '') {
+        return `${normalizeStr(name)}||${normalizeStr(details)}||${normalizeStr(code)}||${price}||${normalizeStr(id2)}`;
     }
 
     function generateCartFilename() {
@@ -2774,7 +2774,7 @@
                         id1,
                         id2,
                         searchable,
-                        key: makeKey(cleanCardName, details, code, price)
+                        key: makeKey(cleanCardName, details, code, price, id2)
                     });
 
                     fullInventoryTotal += price * quantity;
@@ -5296,6 +5296,116 @@
         cartFileInput.value = '';
     });
 
+    function findInventoryMatches(cleanCardName, rawDetails, code, price, id2) {
+        const normName = normalizeStr(cleanCardName);
+        const normDetails = normalizeStr(rawDetails);
+        const normCode = normalizeStr(code);
+        const normId2 = normalizeStr(id2);
+        const matches = [];
+
+        for (const item of inventoryByKey.values()) {
+            if (
+                normalizeStr(item.name) === normName &&
+                normalizeStr(item.details) === normDetails &&
+                normalizeStr(item.code) === normCode &&
+                item.price === price
+            ) {
+                if (normId2) {
+                    if (normalizeStr(item.id2) === normId2) matches.push(item);
+                } else {
+                    matches.push(item);
+                }
+            }
+        }
+        return matches;
+    }
+
+    function finalizeLoadedCart(targetCart, skippedCount) {
+        cart = targetCart;
+        saveCartToStorage();
+        if (cart.size > 0) {
+            clearFilterInputs();
+            showCartOnlyState = true;
+            document.body.classList.add('cart-view');
+            cartMenu.classList.add('hidden');
+            cartToggle.setAttribute('aria-expanded', 'false');
+            updateCartUI();
+            resetAndRender();
+            updateModalCartArea();
+        } else {
+            refreshAfterCartChange();
+        }
+
+        if (skippedCount > 0) {
+            showMessageModal(
+                `Se omitieron ${skippedCount} variante(s) que no coinciden con el listado actual.`,
+                'Aviso'
+            );
+        }
+    }
+
+    function promptAmbiguousCartVariants(ambiguousList, targetCart, skippedCount) {
+        let index = 0;
+
+        function askNext() {
+            if (index >= ambiguousList.length) {
+                finalizeLoadedCart(targetCart, skippedCount);
+                return;
+            }
+
+            const entry = ambiguousList[index++];
+            const overlay = document.createElement('div');
+            overlay.style.cssText = 'position:fixed;inset:0;background:rgba(0,0,0,0.68);display:flex;align-items:center;justify-content:center;z-index:9999;padding:16px;';
+
+            const box = document.createElement('div');
+            box.style.cssText = 'background:#1e1e24;color:#fff;border:1px solid rgba(255,255,255,0.18);border-radius:12px;max-width:480px;width:100%;padding:20px;box-shadow:0 12px 32px rgba(0,0,0,0.55);font-family:inherit;';
+
+            const title = document.createElement('h3');
+            title.style.cssText = 'margin:0 0 8px;font-size:1.08rem;';
+            title.textContent = 'Carrito en formato antiguo';
+
+            const desc = document.createElement('p');
+            desc.style.cssText = 'margin:0 0 14px;font-size:0.92rem;line-height:1.45;opacity:0.92;';
+            desc.textContent = `El ítem "${entry.name} [${entry.code}]" (${entry.details}) aplica a ${entry.candidates.length} variantes del listado actual. Selecciona cuál variante deseas agregar (cantidad: ${entry.qty}):`;
+
+            const list = document.createElement('div');
+            list.style.cssText = 'display:flex;flex-direction:column;gap:8px;margin-bottom:14px;';
+
+            entry.candidates.forEach(item => {
+                const btn = document.createElement('button');
+                btn.type = 'button';
+                btn.style.cssText = 'text-align:left;padding:10px 12px;border-radius:8px;border:1px solid rgba(255,255,255,0.22);background:#2a2a33;color:#fff;cursor:pointer;font-size:0.9rem;line-height:1.35;';
+                btn.textContent = `[${item.price} CUP] ${item.details} (${item.code}, ${item.id2}) — Stock: ${item.quantity}`;
+                btn.addEventListener('click', () => {
+                    const prev = targetCart.get(item.key) || 0;
+                    targetCart.set(item.key, Math.min(item.quantity, prev + entry.qty));
+                    overlay.remove();
+                    askNext();
+                });
+                list.appendChild(btn);
+            });
+
+            const skipBtn = document.createElement('button');
+            skipBtn.type = 'button';
+            skipBtn.style.cssText = 'width:100%;padding:9px 12px;border-radius:8px;border:none;background:rgba(255,255,255,0.12);color:#e2e2e2;cursor:pointer;font-size:0.88rem;';
+            skipBtn.textContent = 'Omitir este ítem';
+            skipBtn.addEventListener('click', () => {
+                skippedCount++;
+                overlay.remove();
+                askNext();
+            });
+
+            box.appendChild(title);
+            box.appendChild(desc);
+            box.appendChild(list);
+            box.appendChild(skipBtn);
+            overlay.appendChild(box);
+            document.body.appendChild(overlay);
+        }
+
+        askNext();
+    }
+
     function parseCartData(text) {
         const cleanText = String(text || '').replace(/^\uFEFF/, '').trim();
         const hasCartSeparator = /^\s*\+{7}\s*$/m.test(cleanText);
@@ -5318,6 +5428,7 @@
         }
 
         const newCart = new Map();
+        const ambiguousItems = [];
         let skipped = 0;
 
         blocks.forEach(block => {
@@ -5335,42 +5446,40 @@
                 const price = parseInt(match[1], 10);
                 const rawDetails = match[2].trim().replace(/\s+/g, ' ');
                 const qty = parseInt(match[3], 10);
-                const code = match[4] ? match[4].trim() : '';
+                const rawIdGroup = match[4] ? match[4].trim() : '';
 
-                const key = makeKey(cleanCardName, rawDetails, code, price);
-                const item = inventoryByKey.get(key);
+                // Soporta formato nuevo "(code, id2)" y formato antiguo "(code)"
+                const idParts = rawIdGroup.split(',').map(p => p.trim()).filter(Boolean);
+                const code = idParts[0] || '';
+                const id2 = idParts.length >= 2 ? idParts[1] : '';
 
-                if (item) {
-                    const prev = newCart.get(key) || 0;
-                    const newQty = Math.min(item.quantity, prev + qty);
-                    newCart.set(key, newQty);
+                const matches = findInventoryMatches(cleanCardName, rawDetails, code, price, id2);
+
+                if (matches.length === 1) {
+                    const item = matches[0];
+                    const prev = newCart.get(item.key) || 0;
+                    newCart.set(item.key, Math.min(item.quantity, prev + qty));
+                } else if (matches.length > 1 && !id2) {
+                    ambiguousItems.push({
+                        name: cleanCardName,
+                        details: rawDetails,
+                        code,
+                        price,
+                        qty,
+                        candidates: matches
+                    });
                 } else {
                     skipped++;
                 }
             }
         });
 
-        cart = newCart;
-        saveCartToStorage();
-        if (cart.size > 0) {
-            clearFilterInputs();
-            showCartOnlyState = true;
-            document.body.classList.add('cart-view');
-            cartMenu.classList.add('hidden');
-            cartToggle.setAttribute('aria-expanded', 'false');
-            updateCartUI();
-            resetAndRender();
-            updateModalCartArea();
-        } else {
-            refreshAfterCartChange();
+        if (ambiguousItems.length > 0) {
+            promptAmbiguousCartVariants(ambiguousItems, newCart, skipped);
+            return true;
         }
 
-        if (skipped > 0) {
-            showMessageModal(
-                `Se omitieron ${skipped} variante(s) que no coinciden con el listado actual.`,
-                'Aviso'
-            );
-        }
+        finalizeLoadedCart(newCart, skipped);
         return true;
     }
 
@@ -5383,7 +5492,8 @@
             if (!item) continue;
 
             const header = `${item.name} [${item.code}]`;
-            const line = `[${item.price} CUP] ${item.details} (${qty}) (${item.code})`;
+            const idPart = item.id2 ? `${item.code}, ${item.id2}` : item.code;
+            const line = `[${item.price} CUP] ${item.details} (${qty}) (${idPart})`;
             blocks.push(`${header}\n${line}`);
         }
 
