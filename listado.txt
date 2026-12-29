@@ -1962,6 +1962,9 @@ Gogoat [sv01-012] (P, Gemi)
 Goldeen [sv08.5-020] (P, saino misaki)
 [140 CUP] Español, Reverse Holo, Cuidada (1) (sv08.5-020, j087vwm5, qsuzytvs)
 -------
+Golduck [PMCG3-016] (P, Kagemaru Himeno)
+[1950 CUP] Japonés, Normal, Jugada (1) (PMCG3-016, dkpqdz35, dkpqdz35)
+-------
 Golduck [swsh10-029] (P, otumami)
 [120 CUP] Inglés, Normal, Jugada (1) (swsh10-029, 2779jrm8, 2779jrm8)
 -------
