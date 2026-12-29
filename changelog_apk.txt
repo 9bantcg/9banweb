@@ -1,1 +1,1 @@
-- Arreglos en el "Modo Nocturno"
+- Mejorada la gestión del carrito
