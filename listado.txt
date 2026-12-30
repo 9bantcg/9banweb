@@ -1205,9 +1205,6 @@ Eevee [SV5a-050] (P, satoma)
 Eevee [swsh7-125] (P, Atsushi Furusawa)
 [550 CUP] Inglés, Normal, Cuidada (1) (swsh7-125, bs311u0z, bs311u0z)
 -------
-Eevee [xy3-80] (P, sui)
-[400 CUP] Inglés, Normal, Jugada (1) (xy3-80, o156ua38, o156ua38)
--------
 Eevee [xy7-63] (P, Kouki Saitou)
 [500 CUP] Inglés, Normal, Cuidada (1) (xy7-63, vygjg0bx, vygjg0bx)
 [350 CUP] Inglés, Normal, Jugada (1) (xy7-63, vygjg0bx, vygjg0bx)
@@ -1826,9 +1823,6 @@ Gloom [xy7-2] (P, Masakazu Fukuda)
 -------
 Goldeen [sv08.5-020] (P, saino misaki)
 [140 CUP] Español, Reverse Holo, Cuidada (1) (sv08.5-020, j087vwm5, qsuzytvs)
--------
-Golduck [PMCG3-016] (P, Kagemaru Himeno)
-[1950 CUP] Japonés, Normal, Jugada (1) (PMCG3-016, dkpqdz35, dkpqdz35)
 -------
 Golduck [swsh10-029] (P, otumami)
 [120 CUP] Inglés, Normal, Jugada (1) (swsh10-029, 2779jrm8, 2779jrm8)
@@ -2727,9 +2721,6 @@ Machop [xy3-44] (P, Kouki Saitou)
 Magcargo [xy1-21] (P, kawayoo)
 [230 CUP] Inglés, Normal, Jugada (1) (xy1-21, xxq60jgf, xxq60jgf)
 -------
-Magikarp [PMCG1-031] (P, Mitsuhiro Arita)
-[9400 CUP] Japonés, Normal, Cuidada (1) (PMCG1-031, 108ntty1, 108ntty1)
--------
 Magmar [sm11-21] (P, Hiroki Asanuma)
 [125 CUP] Inglés, Normal, Jugada (1) (sm11-21, df4tsr2e, df4tsr2e)
 -------
@@ -2921,7 +2912,7 @@ Minccino [swsh9-124] (P, Mina Nakai)
 [100 CUP] Inglés, Normal, Cuidada (1) (swsh9-124, 9i2nicqj, 9i2nicqj)
 -------
 Miracle Headset [sv08-183] (T, inose yukie)
-[840 CUP] Inglés, Normal, Cuidada (2) (sv08-183, dp4kb7dv, dp4kb7dv)
+[840 CUP] Inglés, Normal, Cuidada (1) (sv08-183, dp4kb7dv, dp4kb7dv)
 -------
 Misdreavus [M2-035] (P, Mousho)
 [150 CUP] Japonés, Normal, Cuidada (5) (M2-035, iz1efjqq, iz1efjqq)
@@ -3670,9 +3661,6 @@ Psychic Energy [sve-005] (E, Desconocido)
 -------
 Psychic Energy [sve-013] (E, Desconocido)
 [75 CUP] Inglés, Normal, Cuidada (9) (sve-013, 9vw82wgv, 9vw82wgv)
--------
-Psyduck [me02.5-039] (P, Jiro Sasumo)
-[220 CUP] Inglés, Normal, Jugada (1) (me02.5-039, 4e9m78b7, 4e9m78b7)
 -------
 Psyduck [swsh7-24] (P, OKACHEKE)
 [320 CUP] Inglés, Normal, Cuidada (1) (swsh7-24, srg3lrtt, srg3lrtt)
@@ -4811,7 +4799,7 @@ Team Rocket's Grimer [SV10-067] (P, Mousho)
 [60 CUP] Japonés, Normal, Cuidada (1) (SV10-067, hiadya9b, hiadya9b)
 -------
 Team Rocket's Houndoom [sv10-038, SV10-017] (P, Anesaki Dynamic)
-[150 CUP] Inglés, Normal, Cuidada (2) (sv10-038, sgxt3413, sgxt3413)
+[150 CUP] Inglés, Normal, Cuidada (1) (sv10-038, sgxt3413, sgxt3413)
 [120 CUP] Japonés, Normal, Cuidada (2) (SV10-017, zad9scib, zad9scib)
 -------
 Team Rocket's Houndour [SV10-016] (P, Krgc)
@@ -5010,9 +4998,6 @@ Tinkaton [SV4M-037] (P, KEIICHIRO ITO)
 Tinkatuff [sv04-084, SV4M-036] (P, Souichirou Gunjima)
 [140 CUP] Inglés, Normal, Jugada (1) (sv04-084, 5pxsioej, 5pxsioej)
 [150 CUP] Japonés, Normal, Cuidada (4) (SV4M-036, np3kuyd8, np3kuyd8)
--------
-Toedscool [sv01-025] (P, Tika Matsuno)
-[120 CUP] Inglés, Reverse Holo, Cuidada (1) (sv01-025, cm0kaj0q, lu6zsy3s)
 -------
 Toedscool [sv04-016, SV4M-007] (P, Souichirou Gunjima)
 [100 CUP] Inglés, Normal, Jugada (1) (sv04-016, n91flica, n91flica)
