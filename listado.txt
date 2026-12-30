@@ -2147,7 +2147,6 @@ Heracross [swsh10-008] (P, aoki)
 [60 CUP] Inglés, Normal, Cuidada (1) (swsh10-008, ol8n7x3d, ol8n7x3d)
 -------
 Hero's Medal [swsh4-152] (T, Toyste Beach)
-[150 CUP] Inglés, Normal, Jugada (1) (swsh4-152, l75xp2ag, l75xp2ag)
 [175 CUP] Inglés, Normal, Cuidada (1) (swsh4-152, l75xp2ag, l75xp2ag)
 -------
 Hilda [sv10.5w-084, M2a-172] (T, yuu)
@@ -2260,9 +2259,6 @@ Hop's Wooloo [SV9-085] (P, Tomomi Ozaki)
 Hop's Zacian ex [M2a-123] (P, aky CG Works)
 [900 CUP] Japonés, Holo, Cuidada (1) (M2a-123, 05u7jzij, 7z22k6to)
 -------
-Hoppip [swsh7-2] (P, Kagemaru Himeno)
-[50 CUP] Inglés, Normal, Jugada (1) (swsh7-2, 878jnh05, 878jnh05)
--------
 Horsea [SV6a-010] (P, Shimaris Yukichi)
 [120 CUP] Japonés, Normal, Cuidada (1) (SV6a-010, ykgy3jhx, ykgy3jhx)
 -------
@@ -2291,14 +2287,8 @@ Houndstone [sv04.5-043] (P, Kouki Saitou)
 [200 CUP] Inglés, Reverse Holo, Cuidada (2) (sv04.5-043, 0g1f1r0v, 0mop2nmo)
 [150 CUP] Inglés, Holo, Cuidada (2) (sv04.5-043, 0g1f1r0v, r40xtar0)
 -------
-Hugh [bw7-130] (T, Yusuke Ohmura)
-[150 CUP] Inglés, Normal, Cuidada (1) (bw7-130, xwze001x, xwze001x)
--------
 Hydrapple [sv10-018] (P, Anesaki Dynamic)
 [230 CUP] Inglés, Holo, Cuidada (2) (sv10-018, tftckj5o, 4meyfh4s)
--------
-Hydreigon ex [sv10.5w-067] (P, 5ban Graphics)
-[600 CUP] Inglés, Holo, Cuidada (1) (sv10.5w-067, fxh5e3o4, 0ne86wnk)
 -------
 Ignition Energy [sv10.5w-086] (E, Desconocido)
 [375 CUP] Inglés, Normal, Cuidada (2) (sv10.5w-086, n6h073zw, n6h073zw)
@@ -2316,9 +2306,6 @@ Indeedee [swsh12-086] (P, kodama)
 Indeedee [swsh8-127] (P, Misa Tsutsui)
 [75 CUP] Inglés, Normal, Jugada (1) (swsh8-127, pijp2ov9, pijp2ov9)
 -------
-Inkay [swsh6-69] (P, Sanosuke Sakuma)
-[140 CUP] Inglés, Normal, Cuidada (1) (swsh6-69, zm56ednz, zm56ednz)
--------
 Inteleon [me01-041, M1S-023] (P, akagi)
 [160 CUP] Inglés, Normal, Cuidada (3) (me01-041, boon8ow0, boon8ow0)
 [150 CUP] Japonés, Normal, Cuidada (1) (M1S-023, ni1a715s, ni1a715s)
@@ -2330,9 +2317,6 @@ Iono [sv02-185] (T, Sanosuke Sakuma)
 -------
 Iono [sv04.5-080] (T, Sanosuke Sakuma)
 [320 CUP] Portugués, Normal, Jugada (1) (sv04.5-080, 0mfk55kc, 0mfk55kc)
--------
-Iono's Bellibolt ex [SV9-030] (P, 5ban Graphics)
-[560 CUP] Coreano, Holo, Cuidada (1) (SV9-030, zjcn0jeh, eqse8tr9)
 -------
 Iono's Electrode [SV9-027] (P, GOTO minori)
 [100 CUP] Coreano, Normal, Jugada (1) (SV9-027, d1ua0kao, d1ua0kao)
@@ -2348,8 +2332,7 @@ Iris's Fighting Spirit [sv09-149, SV9-094] (T, yuu)
 [100 CUP] Coreano, Normal, Jugada (2) (SV9-094, hgrthfo1, hgrthfo1)
 [125 CUP] Japonés, Normal, Cuidada (1) (SV9-094, hgrthfo1, hgrthfo1)
 -------
-Iron Boulder [sv08.5-046, SV7-047] (P, GIDORA)
-[175 CUP] Inglés, Holo, Cuidada (1) (sv08.5-046, 7zc03g8u, 6943k5al)
+Iron Boulder [SV7-047] (P, GIDORA)
 [175 CUP] Japonés, Holo, Cuidada (2) (SV7-047, 8kc75spb, h8abrljl)
 -------
 Iron Bundle [SV6-037] (P, nagimiso)
@@ -2371,9 +2354,6 @@ Iron Moth [sv06.5-009, SV6a-009] (P, Shinji Kanda)
 [110 CUP] Inglés, Normal, Jugada (1) (sv06.5-009, sywebr7k, sywebr7k)
 [100 CUP] Portugués, Normal, Jugada (1) (sv06.5-009, sywebr7k, sywebr7k)
 [150 CUP] Japonés, Normal, Cuidada (3) (SV6a-009, b0mhdqdt, b0mhdqdt)
--------
-Iron Treads ex [sv01-143] (P, 5ban Graphics)
-[640 CUP] Inglés, Holo, Cuidada (1) (sv01-143, jehwux40, d9ok3nu7)
 -------
 Jacinthe [me03-075, M3-076] (T, Susumu Maeya)
 [250 CUP] Inglés, Reverse Holo, Cuidada (1) (me03-075, 1e0h121n, shf4qpk1)
@@ -2438,29 +2418,11 @@ Kadabra [M1S-037] (P, Saboteri)
 Kakuna [me04-002] (P, Mugi Hamada)
 [220 CUP] Inglés, Reverse Holo, Cuidada (1) (me04-002, xz4ysxwp, ivotzx1r)
 -------
-Kakuna [swsh3.5-3] (P, Miki Tanaka)
-[125 CUP] Inglés, Normal, Cuidada (1) (swsh3.5-3, qscwo0bl, qscwo0bl)
--------
-Kakuna [swsh4-2] (P, Naoyo Kimura)
-[60 CUP] Inglés, Normal, Cuidada (1) (swsh4-2, eldfyem4, eldfyem4)
--------
-Kakuna [xy5-2] (P, Kagemaru Himeno)
-[150 CUP] Inglés, Normal, Cuidada (1) (xy5-2, 8x0z931r, 8x0z931r)
--------
 Kangaskhan [sv10-151] (P, Sanosuke Sakuma)
 [160 CUP] Inglés, Normal, Cuidada (1) (sv10-151, m1iiy2b4, m1iiy2b4)
 -------
-Kangaskhan [svp-202] (P, Uta)
-[900 CUP] Inglés, Cosmos Holo, Cuidada (1) (svp-202, t9h0hj6d, 2qzjl2ub)
--------
-Kangaskhan ex [svp-055] (P, N-DESIGN Inc.)
-[8500 CUP] Inglés, Holo, Cuidada (1) (svp-055, bg0f0dv6, 7zpyg1xn)
--------
 Karen's Conviction [swsh6-144] (T, Ken Sugimori)
 [175 CUP] Inglés, Normal, Cuidada (4) (swsh6-144, sg6z9izz, sg6z9izz)
--------
-Karrablast [sv10.5b-009] (P, DOM)
-[140 CUP] Inglés, Reverse Holo, Cuidada (1) (sv10.5b-009, nzr708va, ebdgon4e)
 -------
 Karrablast [swsh3-8] (P, Mizue)
 [60 CUP] Inglés, Normal, Cuidada (1) (swsh3-8, 8nm0flre, 8nm0flre)
@@ -2539,14 +2501,8 @@ Lana's Aid [SV5a-064] (T, Atsushi Furusawa)
 Lana's Aid [SV8a-168] (T, Atsushi Furusawa)
 [300 CUP] Japonés, Normal, Cuidada (1) (SV8a-168, 7n00h1vp, 7n00h1vp)
 -------
-Lance [swsh12-159] (T, Ken Sugimori)
-[150 CUP] Inglés, Normal, Cuidada (1) (swsh12-159, kk0v3n03, kk0v3n03)
--------
 Larry [sv04-165] (T, Akira Komayama)
 [150 CUP] Inglés, Normal, Cuidada (2) (sv04-165, 0z0oqgnh, 0z0oqgnh)
--------
-Larry's Dudunsparce ex [me02.5-164] (P, 5ban Graphics)
-[680 CUP] Inglés, Holo, Cuidada (1) (me02.5-164, zl5zbwt7, fl5n0d3y)
 -------
 Larvesta [sv03-040] (P, Yuka Morii)
 [100 CUP] Inglés, Normal, Jugada (1) (sv03-040, lm7o3w5i, lm7o3w5i)
@@ -2581,9 +2537,6 @@ Lechonk [sv04.5-071] (P, Mina Nakai)
 -------
 Lechonk [sv09-139] (P, OKACHEKE)
 [50 CUP] Español Latino, Normal, Jugada (1) (sv09-139, 13w47ych, 13w47ych)
--------
-Ledian [sv07-003] (P, Masako Tomii)
-[160 CUP] Inglés, Holo, Cuidada (1) (sv07-003, 22873n69, ktcxz77j)
 -------
 Ledyba [SV7-001] (P, Whisker)
 [60 CUP] Japonés, Normal, Cuidada (2) (SV7-001, vztq9mvd, vztq9mvd)
@@ -2659,9 +2612,6 @@ Lillie's Determination [me02.5-192] (T, Atsushi Furusawa)
 Lillie's Pearl [sv09-151] (T, AYUMI ODASHIMA)
 [200 CUP] Portugués, Normal, Cuidada (1) (sv09-151, k0nyt4kb, k0nyt4kb)
 -------
-Lillie's Ribombee [sv09-067] (P, mashu)
-[140 CUP] Portugués, Holo, Cuidada (1) (sv09-067, h0k71aa3, mvs9snca)
--------
 Lillipup [sm1-103] (P, MAHOU)
 [100 CUP] Portugués, Normal, Cuidada (1) (sm1-103, dsz1wxtg, dsz1wxtg)
 -------
@@ -2687,11 +2637,8 @@ Litleo [sv08.5-015] (P, Whisker)
 [80 CUP] Inglés, Normal, Cuidada (1) (sv08.5-015, ykclya0v, ykclya0v)
 [75 CUP] Inglés, Normal, Jugada (2) (sv08.5-015, ykclya0v, ykclya0v)
 -------
-Litleo [xy11-22] (P, Kyoko Umemoto)
-[80 CUP] Inglés, Normal, Jugada (1) (xy11-22, vdmtb2e5, vdmtb2e5)
--------
 Litleo [xy2-19] (P, 5ban Graphics)
-[155 CUP] Inglés, Normal, Jugada (2) (xy2-19, juutli0k, juutli0k)
+[155 CUP] Inglés, Normal, Jugada (1) (xy2-19, juutli0k, juutli0k)
 -------
 Litten [sm1-24] (P, Akira Komayama)
 [125 CUP] Francés, Normal, Jugada (1) (sm1-24, gm0g13bi, gm0g13bi)
@@ -2699,9 +2646,6 @@ Litten [sm1-24] (P, Akira Komayama)
 -------
 Litten [swsh12-030] (P, Narumi Sato)
 [100 CUP] Inglés, Normal, Cuidada (1) (swsh12-030, qsczntog, qsczntog)
--------
-Litwick [sm2-11] (P, Mitsuhiro Arita)
-[110 CUP] Inglés, Normal, Jugada (1) (sm2-11, kq7w8wij, kq7w8wij)
 -------
 Litwick [sv06-036, SV6-019] (P, Saya Tsuruta)
 [140 CUP] Inglés, Normal, Cuidada (1) (sv06-036, c8sizxl3, c8sizxl3)
@@ -2763,7 +2707,7 @@ Lucky Helmet [xy7-77] (T, Toyste Beach)
 Lucky Ice Pop [swsh7-150] (T, inose yukie)
 [150 CUP] Inglés, Normal, Jugada (3) (swsh7-150, 0imcyiao, 0imcyiao)
 [120 CUP] Español, Normal, Muy jugada (1) (swsh7-150, 0imcyiao, 0imcyiao)
-[175 CUP] Inglés, Normal, Cuidada (2) (swsh7-150, 0imcyiao, 0imcyiao)
+[175 CUP] Inglés, Normal, Cuidada (1) (swsh7-150, 0imcyiao, 0imcyiao)
 -------
 Ludicolo [M2-007] (P, Anesaki Dynamic)
 [140 CUP] Japonés, Normal, Cuidada (3) (M2-007, x1lxbtta, x1lxbtta)
@@ -2808,9 +2752,6 @@ Machop [xy3-44] (P, Kouki Saitou)
 Magcargo [xy1-21] (P, kawayoo)
 [230 CUP] Inglés, Normal, Jugada (1) (xy1-21, xxq60jgf, xxq60jgf)
 -------
-Magcargo ex [sv06-029] (P, PLANETA Mochizuki)
-[600 CUP] Inglés, Holo, Cuidada (1) (sv06-029, 4o0rdyak, 4mac8d02)
--------
 Magikarp [PMCG1-031] (P, Mitsuhiro Arita)
 [9400 CUP] Japonés, Normal, Cuidada (1) (PMCG1-031, 108ntty1, 108ntty1)
 -------
@@ -2829,11 +2770,8 @@ Magmar [swsh9-019] (P, Shinji Kanda)
 Magnetic Metal Energy [me04-085] (E, Desconocido)
 [350 CUP] Inglés, Normal, Cuidada (2) (me04-085, su053qio, su053qio)
 -------
-Maintenance [xy12-79] (T, Keiji Kinebuchi)
-[125 CUP] Inglés, Normal, Muy jugada (1) (xy12-79, 4a3vwzol, 4a3vwzol)
--------
 Maintenance [xy3-96] (T, Toyste Beach)
-[150 CUP] Inglés, Normal, Jugada (2) (xy3-96, ebt1ltvk, ebt1ltvk)
+[150 CUP] Inglés, Normal, Jugada (1) (xy3-96, ebt1ltvk, ebt1ltvk)
 -------
 Makuhita [sm1-67] (P, Mina Nakai)
 [80 CUP] Inglés, Normal, Jugada (2) (sm1-67, 7xc2slac, 7xc2slac)
@@ -2851,7 +2789,7 @@ Mankey [sv10-090, SV10-045] (P, Ayako Ozaki)
 [80 CUP] Japonés, Normal, Cuidada (3) (SV10-045, t2mhijkf, t2mhijkf)
 -------
 Mankey [swsh8-133] (P, sowsow)
-[130 CUP] Inglés, Normal, Cuidada (2) (swsh8-133, enz40o0e, enz40o0e)
+[130 CUP] Inglés, Normal, Cuidada (1) (swsh8-133, enz40o0e, enz40o0e)
 [110 CUP] Inglés, Normal, Jugada (2) (swsh8-133, enz40o0e, enz40o0e)
 -------
 Maractus [sv04.5-003] (P, Masako Tomii)
@@ -2867,18 +2805,12 @@ Maractus [swsh1-7] (P, Atsuko Nishida)
 Marill [SV2P-016] (P, saino misaki)
 [125 CUP] Japonés, Normal, Cuidada (3) (SV2P-016, ke0p3o0s, ke0p3o0s)
 -------
-Marill [swsh8-58] (P, sowsow)
-[210 CUP] Inglés, Normal, Cuidada (1) (swsh8-58, vwut5csv, vwut5csv)
--------
 Marnie's Impidimp [sv10-134] (P, KEIICHIRO ITO)
 [100 CUP] Inglés, Normal, Cuidada (1) (sv10-134, 48gx07tq, 48gx07tq)
 [175 CUP] Inglés, Reverse Holo, Jugada (1) (sv10-134, 48gx07tq, w0duozw0)
 -------
 Marnie's Morpeko [sv10-137] (P, Mina Nakai)
 [150 CUP] Inglés, Normal, Cuidada (1) (sv10-137, 0udw6hpi, 0udw6hpi)
--------
-Marnie's Pride [swsh9-145] (T, saino misaki)
-[150 CUP] Inglés, Normal, Cuidada (1) (swsh9-145, 256hjnh9, 256hjnh9)
 -------
 Marnie's Scrafty [sv10-133] (P, Kazumasa Yasukuni)
 [230 CUP] Inglés, Reverse Holo, Cuidada (1) (sv10-133, i80cfbhj, f1qakq40)
@@ -2892,9 +2824,6 @@ Marowak [SV7-049] (P, cochi8i)
 -------
 Marshadow [me01-080] (P, Tomomi Ozaki)
 [125 CUP] Inglés, Normal, Cuidada (2) (me01-080, hkkypau6, hkkypau6)
--------
-Marshadow [swsh7-80] (P, Yuya Oka)
-[250 CUP] Inglés, Holo (Trick or Trade), Cuidada (1) (swsh7-80, i107qrjl, 6ln850th)
 -------
 Masquerain [SV4M-002] (P, kantaro)
 [100 CUP] Japonés, Normal, Cuidada (3) (SV4M-002, a0dogpdv, a0dogpdv)
@@ -2912,20 +2841,14 @@ Medical Energy [sv04-182, SV3a-062] (E, Desconocido)
 [350 CUP] Portugués, Reverse Holo, Cuidada (1) (sv04-182, ldlgeyj7, 0o1h9oe8)
 [250 CUP] Portugués, Normal, Cuidada (1) (sv04-182, ldlgeyj7, ldlgeyj7)
 [250 CUP] Inglés, Normal, Cuidada (1) (sv04-182, ldlgeyj7, ldlgeyj7)
-[400 CUP] Inglés, Reverse Holo, Cuidada (4) (sv04-182, ldlgeyj7, 0o1h9oe8)
+[400 CUP] Inglés, Reverse Holo, Cuidada (3) (sv04-182, ldlgeyj7, 0o1h9oe8)
 [200 CUP] Japonés, Normal, Cuidada (2) (SV3a-062, fdwn60ih, fdwn60ih)
 -------
 Mega Abomasnow ex [me01-036] (P, 5ban Graphics)
-[840 CUP] Inglés, Holo, Cuidada (2) (me01-036, z6cjxzd1, wgnlpuxc)
+[840 CUP] Inglés, Holo, Cuidada (1) (me01-036, z6cjxzd1, wgnlpuxc)
 -------
 Mega Camerupt ex [me01-022] (P, 5ban Graphics)
-[640 CUP] Inglés, Holo, Cuidada (2) (me01-022, xsu0ggmi, f8jvubht)
--------
-Mega Catcher [xy10-104] (T, Toyste Beach)
-[275 CUP] Inglés, Normal, Cuidada (1) (xy10-104, y13gezs8, y13gezs8)
--------
-Mega Emboar ex [me02.5-031] (P, 5ban Graphics)
-[700 CUP] Inglés, Holo, Cuidada (1) (me02.5-031, 1f7mj5cf, wn9jf2o1)
+[640 CUP] Inglés, Holo, Cuidada (1) (me01-022, xsu0ggmi, f8jvubht)
 -------
 Mega Froslass ex [M2a-036] (P, 5ban Graphics)
 [940 CUP] Japonés, Holo, Cuidada (3) (M2a-036, hwy61sqc, qkv4o3op)
@@ -2933,41 +2856,25 @@ Mega Froslass ex [M2a-036] (P, 5ban Graphics)
 Mega Gardevoir ex [M2a-071] (P, takuyoa)
 [920 CUP] Japonés, Holo, Cuidada (1) (M2a-071, 9lbo0qpu, 3huo8p4h)
 -------
-Mega Hawlucha ex [me02.5-116, M2a-094] (P, 5ban Graphics)
-[770 CUP] Inglés, Holo, Cuidada (1) (me02.5-116, j3tvo9ws, i97zr9r3)
-[725 CUP] Japonés, Holo, Cuidada (1) (M2a-094, lxw42uhr, qo0q5j62)
--------
 Mega Heracross ex [me02-004] (P, 5ban Graphics)
-[600 CUP] Inglés, Holo, Cuidada (3) (me02-004, w517tvse, leeo2wh5)
+[600 CUP] Inglés, Holo, Cuidada (2) (me02-004, w517tvse, leeo2wh5)
 -------
 Mega Latias ex [M1S-049] (P, 5ban Graphics)
 [680 CUP] Japonés, Normal, Cuidada (1) (M1S-049, erjkvh4f, erjkvh4f)
--------
-Mega Sharpedo ex [me02-061] (P, 5ban Graphics)
-[750 CUP] Inglés, Holo, Cuidada (1) (me02-061, zbteulbp, 1djxqwr6)
 -------
 Mega Signal [me01-121, M1S-058] (T, inose yukie)
 [250 CUP] Inglés, Normal, Cuidada (27) (me01-121, z9h504k5, z9h504k5)
 [230 CUP] Japonés, Normal, Cuidada (2) (M1S-058, b470owxh, b470owxh)
 -------
-Mega Skarmory ex [me03-055] (P, 5ban Graphics)
-[700 CUP] Inglés, Holo, Cuidada (1) (me03-055, ov8wip59, xcuehidm)
--------
-Mega Turbo [xy6-86] (T, Toyste Beach)
-[260 CUP] Inglés, Normal, Cuidada (1) (xy6-86, 3lf0zqw1, 3lf0zqw1)
--------
 Mega Zygarde ex [me03-047] (P, takuyoa)
-[680 CUP] Inglés, Holo, Cuidada (2) (me03-047, xc9hl816, mxh3ez0y)
+[680 CUP] Inglés, Holo, Cuidada (1) (me03-047, xc9hl816, mxh3ez0y)
 -------
 Mela [sv04-167] (T, kirisAki)
 [150 CUP] Inglés, Normal, Cuidada (1) (sv04-167, t0086fa4, t0086fa4)
 [140 CUP] Portugués, Normal, Cuidada (1) (sv04-167, t0086fa4, t0086fa4)
 -------
-Melmetal ex [sv07-105] (P, takuyoa)
-[720 CUP] Inglés, Holo, Cuidada (1) (sv07-105, pfrs3k68, jfjk69g7)
--------
 Melony [swsh6-146] (T, take)
-[150 CUP] Inglés, Normal, Cuidada (6) (swsh6-146, g0loyjma, g0loyjma)
+[150 CUP] Inglés, Normal, Cuidada (5) (swsh6-146, g0loyjma, g0loyjma)
 -------
 Meowscarada ex [sv02-015] (P, 5ban Graphics)
 [980 CUP] Inglés, Holo, Cuidada (1) (sv02-015, j0k0gh0z, 7hk1cbhv)
@@ -2981,15 +2888,9 @@ Meowstic [swsh12-082] (P, Taira Akitsu)
 Meowth [SV6a-048] (P, sui)
 [140 CUP] Japonés, Normal, Cuidada (4) (SV6a-048, n5lgaszq, n5lgaszq)
 -------
-Meowth [sm10-147] (P, Shibuzoh.)
-[1750 CUP] Inglés, Normal, Muy jugada (1) (sm10-147, 2vfg1fav, 2vfg1fav)
--------
 Meowth [sv03.5-052, SV2a-052] (P, Naoki Saito)
 [150 CUP] Inglés, Normal, Jugada (1) (sv03.5-052, qjnq41k8, qjnq41k8)
 [120 CUP] Japonés, Normal, Cuidada (1) (SV2a-052, y78p8hvj, y78p8hvj)
--------
-Meowth [xy11-88] (P, Masakazu Fukuda)
-[290 CUP] Inglés, Normal, Cuidada (1) (xy11-88, aga534hx, aga534hx)
 -------
 Meowth [xy7-61] (P, Kanako Eo)
 [270 CUP] Inglés, Normal, Cuidada (1) (xy7-61, txxldblq, txxldblq)
@@ -3020,14 +2921,12 @@ Milcery [sv07-064, SV7-043] (P, OKACHEKE)
 [155 CUP] Inglés, Normal, Jugada (1) (sv07-064, ufilifqz, ufilifqz)
 [125 CUP] Japonés, Normal, Cuidada (4) (SV7-043, 0700n2ib, 0700n2ib)
 -------
-Milcery [swsh4-80] (P, Kouki Saitou)
-[140 CUP] Inglés, Normal, Cuidada (1) (swsh4-80, 8hskls8y, 8hskls8y)
--------
 Milcery [swsh9-070] (P, Misa Tsutsui)
-[190 CUP] Inglés, Normal, Cuidada (4) (swsh9-070, trhwtqbt, trhwtqbt)
+[175 CUP] Inglés, Normal, Jugada (3) (swsh9-070, trhwtqbt, trhwtqbt)
 -------
 Milo [swsh2-161] (T, take)
-[140 CUP] Inglés, Normal, Jugada (3) (swsh2-161, 2n0cmowr, 2n0cmowr)
+[140 CUP] Inglés, Normal, Jugada (1) (swsh2-161, 2n0cmowr, 2n0cmowr)
+[150 CUP] Inglés, Normal, Cuidada (1) (swsh2-161, 2n0cmowr, 2n0cmowr)
 -------
 Miltank [SV4M-053] (P, sowsow)
 [120 CUP] Japonés, Normal, Cuidada (4) (SV4M-053, ylnxx2b2, ylnxx2b2)
@@ -3040,23 +2939,14 @@ Miltank [sv08.5-081] (P, Keisin)
 [70 CUP] Inglés, Normal, Cuidada (1) (sv08.5-081, 45f73ig0, 45f73ig0)
 [60 CUP] Español, Normal, Cuidada (2) (sv08.5-081, 45f73ig0, 45f73ig0)
 -------
-Miltank [xy2-83] (P, Kanako Eo)
-[200 CUP] Inglés, Normal, Jugada (1) (xy2-83, cn041ief, cn041ief)
--------
 Minccino [SV11B-077] (P, Ayako Ozaki)
 [60 CUP] Japonés, Normal, Cuidada (1) (SV11B-077, uluss8r3, uluss8r3)
 -------
 Minccino [swsh1-146] (P, sowsow)
-[200 CUP] Inglés, Normal, Cuidada (2) (swsh1-146, qpbolhtx, qpbolhtx)
+[200 CUP] Inglés, Normal, Cuidada (1) (swsh1-146, qpbolhtx, qpbolhtx)
 -------
 Minccino [swsh9-124] (P, Mina Nakai)
-[100 CUP] Inglés, Normal, Cuidada (2) (swsh9-124, 9i2nicqj, 9i2nicqj)
--------
-Minccino [tk-bw-z-4] (P, sui)
-[1270 CUP] Inglés, Normal, Cuidada (1) (tk-bw-z-4, 2t5qux7x, 2t5qux7x)
--------
-Minccino [xy10-87] (P, Mizue)
-[140 CUP] Inglés, Normal, Cuidada (1) (xy10-87, 6f094c5f, 6f094c5f)
+[100 CUP] Inglés, Normal, Cuidada (1) (swsh9-124, 9i2nicqj, 9i2nicqj)
 -------
 Miracle Headset [sv08-183] (T, inose yukie)
 [840 CUP] Inglés, Normal, Cuidada (2) (sv08-183, dp4kb7dv, dp4kb7dv)
@@ -3082,30 +2972,23 @@ Mist Energy [sv05-161, SV5M-071] (E, Desconocido)
 [500 CUP] Japonés, Normal, Cuidada (2) (SV5M-071, 0h4bm8mu, 0h4bm8mu)
 -------
 Misty's Determination [xy9-104] (T, Ken Sugimori)
-[150 CUP] Inglés, Normal, Jugada (2) (xy9-104, a7cb0yax, a7cb0yax)
-[150 CUP] Español, Normal, Cuidada (1) (xy9-104, a7cb0yax, a7cb0yax)
+[175 CUP] Inglés, Normal, Cuidada (1) (xy9-104, a7cb0yax, a7cb0yax)
+[150 CUP] Español, Normal, Jugada (1) (xy9-104, a7cb0yax, a7cb0yax)
 -------
 Misty’s Determination [sm115-62] (T, Megumi Mizutani)
-[300 CUP] Inglés, Normal, Cuidada (7) (sm115-62, 2hvixcwl, 2hvixcwl)
+[300 CUP] Inglés, Normal, Cuidada (6) (sm115-62, 2hvixcwl, 2hvixcwl)
 -------
 Monferno [SV5a-016] (P, Scav)
 [110 CUP] Japonés, Normal, Cuidada (2) (SV5a-016, cnjwju5o, cnjwju5o)
 -------
 Moomoo Cheese [swsh4-156] (T, 5ban Graphics)
-[150 CUP] Inglés, Normal, Cuidada (2) (swsh4-156, zfem2hm2, zfem2hm2)
--------
-Moon & Sun Badge [swsh7-151] (T, Studio Bora Inc.)
-[100 CUP] Inglés, Normal, Cuidada (1) (swsh7-151, 0ikk6c3p, 0ikk6c3p)
+[140 CUP] Inglés, Normal, Jugada (1) (swsh4-156, zfem2hm2, zfem2hm2)
 -------
 Moonlit Hill [sv04.5-081] (T, AYUMI ODASHIMA)
 [250 CUP] Inglés, Normal, Cuidada (1) (sv04.5-081, qi5pevl6, qi5pevl6)
 -------
 Morelull [sm1-16] (P, Saya Tsuruta)
-[125 CUP] Inglés, Normal, Cuidada (3) (sm1-16, wktap22m, wktap22m)
--------
-Morelull [swsh3-79] (P, Suwama Chiaki)
-[250 CUP] Inglés, Reverse Holo, Cuidada (1) (swsh3-79, 9w1pua9a, 4mc8fkov)
-[60 CUP] Inglés, Normal, Jugada (1) (swsh3-79, 9w1pua9a, 9w1pua9a)
+[125 CUP] Inglés, Normal, Cuidada (2) (sm1-16, wktap22m, wktap22m)
 -------
 Morgrem [sv09-072] (P, Lee HyunJung)
 [200 CUP] Inglés, Reverse Holo, Cuidada (1) (sv09-072, 4pal5h9g, bqhut2e6)
@@ -3114,10 +2997,10 @@ Morpeko [SV5a-030] (P, kodama)
 [175 CUP] Japonés, Normal, Cuidada (2) (SV5a-030, 6dvly227, 6dvly227)
 -------
 Morpeko [swsh2-73] (P, Kouki Saitou)
-[275 CUP] Inglés, Normal, Cuidada (3) (swsh2-73, l3ct8fs2, l3ct8fs2)
+[275 CUP] Inglés, Normal, Cuidada (2) (swsh2-73, l3ct8fs2, l3ct8fs2)
 -------
 Morpeko [swsh4.5-36] (P, Hideki Ishikawa)
-[210 CUP] Inglés, Normal, Cuidada (3) (swsh4.5-36, fqfdv5j4, fqfdv5j4)
+[210 CUP] Inglés, Normal, Cuidada (2) (swsh4.5-36, fqfdv5j4, fqfdv5j4)
 -------
 Morty's Conviction [SV5K-069] (T, GIDORA)
 [200 CUP] Japonés, Normal, Cuidada (1) (SV5K-069, vbuudi8w, vbuudi8w)
@@ -3134,15 +3017,11 @@ Mr. Mime [xy1-91] (P, Mizue)
 Mudbray [SV5K-037] (P, Narumi Sato)
 [125 CUP] Japonés, Normal, Cuidada (1) (SV5K-037, u1ehag47, u1ehag47)
 -------
-Mudbray [sm3-77] (P, Saya Tsuruta)
-[150 CUP] Inglés, Normal, Jugada (1) (sm3-77, cdc82mlz, cdc82mlz)
--------
-Mudbray [sv10-107, SV9a-045] (P, Aliya Chen)
-[110 CUP] Inglés, Normal, Cuidada (1) (sv10-107, 0kuh6an8, 0kuh6an8)
+Mudbray [SV9a-045] (P, Aliya Chen)
 [125 CUP] Japonés, Normal, Cuidada (1) (SV9a-045, 45sgol6r, 45sgol6r)
 -------
-Mudbray [swsh1-105] (P, Shibuzoh.)
-[140 CUP] Inglés, Normal, Muy jugada (1) (swsh1-105, 7lsiewf8, 7lsiewf8)
+Mudbray [sm3-77] (P, Saya Tsuruta)
+[150 CUP] Inglés, Normal, Jugada (1) (sm3-77, cdc82mlz, cdc82mlz)
 -------
 Mudbray [swsh4-96] (P, Naoyo Kimura)
 [125 CUP] Inglés, Normal, Jugada (1) (swsh4-96, 3wvl6yti, 3wvl6yti)
@@ -3159,12 +3038,6 @@ Munkidori [sv06-095] (P, kodama)
 -------
 Munkidori [sv08.5-044] (P, kodama)
 [350 CUP] Inglés, Holo, Cuidada (1) (sv08.5-044, klbtce9d, 2lds9aan)
--------
-Munna [sm11-88] (P, Shibuzoh.)
-[3000 CUP] Inglés, Normal, Jugada (1) (sm11-88, k0m003h9, k0m003h9)
--------
-Munna [swsh8-121] (P, miki kudo)
-[75 CUP] Inglés, Normal, Cuidada (1) (swsh8-121, slz2bhoq, slz2bhoq)
 -------
 Mystery Garden [me01-122, M1S-063] (T, AYUMI ODASHIMA)
 [300 CUP] Inglés, Normal, Cuidada (3) (me01-122, g6pzel22, g6pzel22)
@@ -3219,35 +3092,19 @@ Nemona [sv04.5-082] (T, Sanosuke Sakuma)
 Nemona's Backpack [sv04.5-083] (T, AYUMI ODASHIMA)
 [140 CUP] Español, Normal, Jugada (1) (sv04.5-083, 9ff0lm84, 9ff0lm84)
 -------
-Night Teleporter [pl3-138] (T, Ryota Saito)
-[150 CUP] Inglés, Normal, Jugada (1) (pl3-138, bo050gfl, bo050gfl)
--------
 Nighttime Mine [M2a-188] (T, Takashi Yamaguchi)
 [275 CUP] Japonés, Normal, Cuidada (1) (M2a-188, 78xw9f7n, 78xw9f7n)
--------
-Nincada [bw6-10] (P, MAHOU)
-[200 CUP] Inglés, Normal, Jugada (1) (bw6-10, 1y927z1k, 1y927z1k)
 -------
 Nincada [me01-016, M1S-007] (P, Kuroimori)
 [60 CUP] Inglés, Normal, Cuidada (1) (me01-016, f1w20xvc, f1w20xvc)
 [60 CUP] Japonés, Normal, Cuidada (3) (M1S-007, 7ev3t6u9, 7ev3t6u9)
 -------
-Nincada [swsh4-13] (P, Sekio)
-[60 CUP] Inglés, Normal, Cuidada (1) (swsh4-13, 0evzno00, 0evzno00)
--------
-Nincada [xy6-9] (P, Kyoko Umemoto)
-[100 CUP] Inglés, Normal, Jugada (1) (xy6-9, tx4hqse3, tx4hqse3)
--------
-Ninetales [me01-020, M1L-011] (P, satoma)
-[130 CUP] Inglés, Normal, Cuidada (1) (me01-020, fykbmfc1, fykbmfc1)
+Ninetales [M1L-011] (P, satoma)
 [125 CUP] Japonés, Normal, Cuidada (1) (M1L-011, jvsah8d7, jvsah8d7)
 -------
 Ninetales [me04-009, M4-009] (P, Ryuta Fuse)
 [150 CUP] Inglés, Normal, Cuidada (7) (me04-009, 06qbihoh, 06qbihoh)
 [125 CUP] Japonés, Normal, Cuidada (1) (M4-009, x5whcnfe, x5whcnfe)
--------
-Ninja Boy [xy11-103] (T, Megumi Mizutani)
-[150 CUP] Inglés, Normal, Cuidada (1) (xy11-103, sa08jwkf, sa08jwkf)
 -------
 Ninjask [M1S-008] (P, Apios)
 [100 CUP] Japonés, Normal, Cuidada (1) (M1S-008, ik3u5vow, ik3u5vow)
@@ -3258,9 +3115,6 @@ Nitro Fire Energy [me04-086] (E, Desconocido)
 Noctowl [SV5K-055] (P, toi8)
 [120 CUP] Japonés, Normal, Cuidada (1) (SV5K-055, mb8usanu, mb8usanu)
 -------
-Noctowl [sv08.5-078] (P, matazo)
-[210 CUP] Inglés, Holo, Cuidada (1) (sv08.5-078, 32xoc80q, 2wq9mdjg)
--------
 Noibat [SV9-080] (P, Tomokazu Komiya)
 [75 CUP] Japonés, Normal, Cuidada (1) (SV9-080, frgfaj5i, frgfaj5i)
 -------
@@ -3270,20 +3124,17 @@ Noibat [sv08.5-090] (P, Masako Tomii)
 -------
 Noibat [xy3-87] (P, 5ban Graphics)
 [130 CUP] Inglés, Normal, Cuidada (1) (xy3-87, 3tuk5law, 3tuk5law)
-[100 CUP] Inglés, Normal, Jugada (5) (xy3-87, 3tuk5law, 3tuk5law)
+[100 CUP] Inglés, Normal, Jugada (2) (xy3-87, 3tuk5law, 3tuk5law)
+[80 CUP] Inglés, Normal, Muy jugada (2) (xy3-87, 3tuk5law, 3tuk5law)
 -------
 Noibat [xy8-131] (P, sui)
-[150 CUP] Inglés, Normal, Cuidada (3) (xy8-131, jjrjicl1, jjrjicl1)
+[150 CUP] Inglés, Normal, Cuidada (2) (xy8-131, jjrjicl1, jjrjicl1)
 [120 CUP] Inglés, Normal, Jugada (2) (xy8-131, jjrjicl1, jjrjicl1)
 -------
 Noivern [SV9-081] (P, Anesaki Dynamic)
 [110 CUP] Japonés, Normal, Cuidada (1) (SV9-081, 8ofp40n2, 8ofp40n2)
 -------
-Noivern ex [sv08.5-091] (P, PLANETA Igarashi)
-[640 CUP] Inglés, Holo, Cuidada (1) (sv08.5-091, gw62gnx1, 9rgez4nc)
--------
 Norman [sv04-168] (T, Hideki Ishikawa)
-[200 CUP] Inglés, Reverse Holo, Cuidada (1) (sv04-168, 42lc85po, lv71uld0)
 [150 CUP] Inglés, Normal, Jugada (1) (sv04-168, 42lc85po, 42lc85po)
 [175 CUP] Inglés, Normal, Cuidada (6) (sv04-168, 42lc85po, 42lc85po)
 -------
@@ -3296,9 +3147,6 @@ Numel [ex1-61] (P, Ken Sugimori)
 Numel [sv03-031] (P, Mizue)
 [100 CUP] Inglés, Normal, Cuidada (1) (sv03-031, m40dbrkp, m40dbrkp)
 [90 CUP] Inglés, Normal, Jugada (1) (sv03-031, m40dbrkp, m40dbrkp)
--------
-Numel [swsh10.5-013] (P, Shibuzoh.)
-[125 CUP] Inglés, Normal, Jugada (1) (swsh10.5-013, a0o65ge1, a0o65ge1)
 -------
 Numel [xy9-12] (P, MAHOU)
 [100 CUP] Inglés, Normal, Muy jugada (1) (xy9-12, 5wn0peb0, 5wn0peb0)
@@ -3315,7 +3163,7 @@ Nymble [SV1a-009] (P, Sekio)
 -------
 Nymble [me02-009, M2-009] (P, Yuka Morii)
 [110 CUP] Inglés, Normal, Cuidada (3) (me02-009, i30bz3k4, i30bz3k4)
-[220 CUP] Inglés, Reverse Holo, Cuidada (2) (me02-009, i30bz3k4, v4nzb5ii)
+[220 CUP] Inglés, Reverse Holo, Cuidada (1) (me02-009, i30bz3k4, v4nzb5ii)
 [60 CUP] Japonés, Normal, Cuidada (6) (M2-009, 43w01vbk, 43w01vbk)
 -------
 Nymble [sv04-013] (P, Pani Kobayashi)
@@ -3337,24 +3185,17 @@ Oddish [M2-001] (P, MINAMINAMI Take)
 [90 CUP] Japonés, Normal, Cuidada (5) (M2-001, mqxv55is, mqxv55is)
 -------
 Oddish [bw7-1] (P, Kanako Eo)
-[300 CUP] Inglés, Normal, Jugada (2) (bw7-1, u4j510y7, u4j510y7)
--------
-Oddish [sm10-5] (P, 0313)
-[175 CUP] Inglés, Normal, Jugada (1) (sm10-5, 66lvzg5g, 66lvzg5g)
+[300 CUP] Inglés, Normal, Jugada (1) (bw7-1, u4j510y7, u4j510y7)
 -------
 Oddish [sv03-001] (P, Midori Harada)
-[60 CUP] Inglés, Normal, Jugada (3) (sv03-001, pmjj3cku, pmjj3cku)
--------
-Oddish [swsh11-001] (P, Miki Tanaka)
-[90 CUP] Inglés, Normal, Jugada (1) (swsh11-001, 3dokzcbu, 3dokzcbu)
+[60 CUP] Inglés, Normal, Jugada (2) (sv03-001, pmjj3cku, pmjj3cku)
 -------
 Oddish [swsh12.5-001] (P, ryoma uratsuka)
 [135 CUP] Español, Normal, Jugada (2) (swsh12.5-001, cv0ukk0p, cv0ukk0p)
-[135 CUP] Inglés, Normal, Jugada (2) (swsh12.5-001, cv0ukk0p, cv0ukk0p)
-[140 CUP] Inglés, Normal, Cuidada (1) (swsh12.5-001, cv0ukk0p, cv0ukk0p)
+[135 CUP] Inglés, Normal, Jugada (1) (swsh12.5-001, cv0ukk0p, cv0ukk0p)
 -------
 Oddish [xy7-1] (P, MAHOU)
-[175 CUP] Inglés, Normal, Jugada (3) (xy7-1, ai390js5, ai390js5)
+[175 CUP] Inglés, Normal, Jugada (2) (xy7-1, ai390js5, ai390js5)
 [155 CUP] Portugués, Normal, Jugada (3) (xy7-1, ai390js5, ai390js5)
 -------
 Ogre's Mask [sv06-159] (T, 5ban Graphics)
@@ -3375,14 +3216,8 @@ Oinkologne [sv04.5-072] (P, Akira Komayama)
 Oinkologne [sv09-140] (P, Mina Nakai)
 [90 CUP] Inglés, Normal, Cuidada (1) (sv09-140, nv32ac27, nv32ac27)
 -------
-Okidogi [me02.5-122] (P, Mitsuhiro Arita)
-[275 CUP] Inglés, Reverse Holo  (Energy), Cuidada (1) (me02.5-122, tkulykp0, 5sdhderl)
--------
 Old Cemetery [swsh6-147] (T, Oswaldo KATO)
-[300 CUP] Inglés, Normal, Cuidada (4) (swsh6-147, ryn8ex43, ryn8ex43)
--------
-Old PC [swsh3-164] (T, Studio Bora Inc.)
-[150 CUP] Inglés, Normal, Jugada (1) (swsh3-164, v46ac9cd, v46ac9cd)
+[300 CUP] Inglés, Normal, Cuidada (3) (swsh6-147, ryn8ex43, ryn8ex43)
 -------
 Onix [M1L-022] (P, Uta)
 [75 CUP] Japonés, Normal, Cuidada (1) (M1L-022, 6n8hvt9r, 6n8hvt9r)
@@ -3402,7 +3237,6 @@ Oranguru [sm1-113] (P, Mitsuhiro Arita)
 [1550 CUP] Inglés, Normal, Cuidada (2) (sm1-113, spr0uz1y, spr0uz1y)
 -------
 Orbeetle [sv04-012, SV4M-005] (P, Oku)
-[170 CUP] Inglés, Reverse Holo, Cuidada (1) (sv04-012, hqfebfgi, eb0q3o0i)
 [120 CUP] Inglés, Normal, Jugada (2) (sv04-012, hqfebfgi, hqfebfgi)
 [110 CUP] Portugués, Normal, Jugada (2) (sv04-012, hqfebfgi, hqfebfgi)
 [140 CUP] Japonés, Normal, Cuidada (1) (SV4M-005, g8n08guz, g8n08guz)
@@ -3411,7 +3245,6 @@ Orbeetle [swsh1-19] (P, Hitoshi Ariga)
 [140 CUP] Inglés, Normal, Cuidada (1) (swsh1-19, 1sh9y6gy, 1sh9y6gy)
 -------
 Oricorio [sv04-067, SV4M-025] (P, Saya Tsuruta)
-[260 CUP] Inglés, Reverse Holo, Cuidada (1) (sv04-067, vdy3nted, z7cxaoq7)
 [150 CUP] Inglés, Normal, Cuidada (1) (sv04-067, vdy3nted, vdy3nted)
 [120 CUP] Japonés, Normal, Cuidada (2) (SV4M-025, yfns5ok5, yfns5ok5)
 -------
@@ -3422,13 +3255,13 @@ Oricorio [swsh8-42] (P, Oswaldo KATO)
 [125 CUP] Inglés, Normal, Jugada (1) (swsh8-42, p0u0r0j7, p0u0r0j7)
 -------
 Oricorio ex [me02-018] (P, akagi)
-[640 CUP] Inglés, Holo, Cuidada (3) (me02-018, b02zy9p5, 483pfofw)
+[640 CUP] Inglés, Holo, Cuidada (2) (me02-018, b02zy9p5, 483pfofw)
 -------
 Pal Pad [sv01-182] (T, Studio Bora Inc.)
 [250 CUP] Inglés, Normal, Cuidada (14) (sv01-182, q62i1voh, q62i1voh)
 -------
 Pal Pad [xy2-92] (T, PLANETA)
-[480 CUP] Inglés, Normal, Jugada (2) (xy2-92, 9ryxvz0j, 9ryxvz0j)
+[480 CUP] Inglés, Normal, Jugada (1) (xy2-92, 9ryxvz0j, 9ryxvz0j)
 -------
 Palafin [SV5K-023] (P, DOM)
 [120 CUP] Japonés, Normal, Cuidada (1) (SV5K-023, k7ykgras, k7ykgras)
@@ -3459,9 +3292,6 @@ Palossand [sm1-75] (P, Kouki Saitou)
 Palossand [sv06-092, SV6-054] (P, Uta)
 [175 CUP] Inglés, Reverse Holo, Jugada (1) (sv06-092, 9g0zvglm, ac6ar3u0)
 [100 CUP] Japonés, Normal, Cuidada (1) (SV6-054, pai9eo5d, pai9eo5d)
--------
-Panic Mask [swsh11-165] (T, Studio Bora Inc.)
-[100 CUP] Inglés, Normal, Cuidada (1) (swsh11-165, kce45f9e, kce45f9e)
 -------
 Pansage [sv04-004] (P, Jerky)
 [50 CUP] Inglés, Normal, Cuidada (1) (sv04-004, 40ypxh8e, 40ypxh8e)
@@ -3506,7 +3336,6 @@ Paras [SV2a-046] (P, Yoriyuki Ikegami)
 -------
 Paras [sm1-4] (P, Ayaka Yoshida)
 [60 CUP] Inglés, Normal, Cuidada (1) (sm1-4, 66notvbu, 66notvbu)
-[40 CUP] Inglés, Normal, Jugada (1) (sm1-4, 66notvbu, 66notvbu)
 -------
 Parasect [SV9-005] (P, Tetsu Kayama)
 [80 CUP] Coreano, Normal, Jugada (1) (SV9-005, hgc1pirq, hgc1pirq)
@@ -3514,14 +3343,10 @@ Parasect [SV9-005] (P, Tetsu Kayama)
 Parasect [sv03.5-047] (P, Yoriyuki Ikegami)
 [90 CUP] Inglés, Normal, Jugada (1) (sv03.5-047, hrgmza9h, hrgmza9h)
 -------
-Parasect [swsh11-005] (P, Pani Kobayashi)
-[120 CUP] Inglés, Normal, Cuidada (1) (swsh11-005, whbfuk2h, whbfuk2h)
--------
 Parasect [xy8-2] (P, Sumiyoshi Kizuki)
 [175 CUP] Inglés, Normal, Jugada (1) (xy8-2, 3hwmeaeh, 3hwmeaeh)
 -------
 Parasol Lady [sv04-169] (T, Cona Nitanda)
-[200 CUP] Inglés, Reverse Holo, Cuidada (1) (sv04-169, scb4qhks, vzko0dxn)
 [150 CUP] Inglés, Normal, Cuidada (1) (sv04-169, scb4qhks, scb4qhks)
 [120 CUP] Inglés, Normal, Jugada (2) (sv04-169, scb4qhks, scb4qhks)
 -------
@@ -3530,31 +3355,29 @@ Passho Berry [sv08-184] (T, Studio Bora Inc.)
 -------
 Patrat [me04-070] (P, Souichirou Gunjima)
 [160 CUP] Inglés, Normal, Cuidada (72) (me04-070, ofog771k, ofog771k)
-[230 CUP] Inglés, Reverse Holo, Cuidada (4) (me04-070, ofog771k, koz1oukg)
+[230 CUP] Inglés, Reverse Holo, Cuidada (3) (me04-070, ofog771k, koz1oukg)
 -------
 Patrat [sv10.5w-072, SV11W-070] (P, Ounishi)
 [60 CUP] Inglés, Normal, Cuidada (2) (sv10.5w-072, 5qmbnrkc, 5qmbnrkc)
 [60 CUP] Japonés, Normal, Cuidada (1) (SV11W-070, 4ob42ovs, 4ob42ovs)
 -------
 Patrat [xy3-84] (P, Kyoko Umemoto)
-[150 CUP] Inglés, Normal, Cuidada (1) (xy3-84, b0dsnb92, b0dsnb92)
 [100 CUP] Inglés, Normal, Jugada (2) (xy3-84, b0dsnb92, b0dsnb92)
 -------
 Patrol Cap [sv03-191] (T, Toyste Beach)
 [120 CUP] Inglés, Normal, Jugada (1) (sv03-191, sha03vym, sha03vym)
 -------
+Pawmi [M2-032] (P, Shimaris Yukichi)
+[125 CUP] Japonés, Normal, Cuidada (1) (M2-032, hnemvjqz, hnemvjqz)
+-------
 Pawmi [SV1V-034] (P, kantaro)
 [125 CUP] Japonés, Normal, Cuidada (1) (SV1V-034, 0p06ir86, 0p06ir86)
--------
-Pawmi [me02-032, M2-032] (P, Shimaris Yukichi)
-[235 CUP] Inglés, Reverse Holo, Cuidada (1) (me02-032, zk5cw2z3, zfix5f87)
-[125 CUP] Japonés, Normal, Cuidada (1) (M2-032, hnemvjqz, hnemvjqz)
 -------
 Pawmi [sv07-056] (P, Natsumi Yoshida)
 [250 CUP] Portugués, Reverse Holo, Cuidada (1) (sv07-056, wp4epw57, 47w1i2o0)
 -------
 Pawmo [me02-033, M2-033] (P, Taiga Kayama)
-[200 CUP] Inglés, Reverse Holo, Cuidada (2) (me02-033, r8052bwq, 3jkcz6j9)
+[175 CUP] Inglés, Reverse Holo, Jugada (1) (me02-033, r8052bwq, 3jkcz6j9)
 [120 CUP] Inglés, Normal, Cuidada (1) (me02-033, r8052bwq, r8052bwq)
 [140 CUP] Japonés, Normal, Cuidada (1) (M2-033, nmn37jut, nmn37jut)
 -------
@@ -3562,7 +3385,7 @@ Pawmo [sv02-075] (P, Hitoshi Ariga)
 [100 CUP] Inglés, Normal, Jugada (1) (sv02-075, h1peuxz1, h1peuxz1)
 -------
 Pawmot [me02-034, M2-034] (P, satoma)
-[160 CUP] Inglés, Holo, Cuidada (4) (me02-034, 76q0wpw3, ac961a6x)
+[160 CUP] Inglés, Holo, Cuidada (3) (me02-034, 76q0wpw3, ac961a6x)
 [230 CUP] Inglés, Reverse Holo, Cuidada (1) (me02-034, 76q0wpw3, dc3znng5)
 [175 CUP] Japonés, Holo, Cuidada (1) (M2-034, x1wvmcit, oqec6d10)
 [150 CUP] Japonés, Holo, Jugada (2) (M2-034, x1wvmcit, oqec6d10)
@@ -3594,10 +3417,10 @@ Persian [SV6a-049] (P, NC Empire)
 [120 CUP] Japonés, Normal, Cuidada (3) (SV6a-049, kosb86c7, kosb86c7)
 -------
 Persian [sv03.5-053] (P, Naoki Saito)
-[200 CUP] Inglés, Normal, Cuidada (2) (sv03.5-053, qhlza57j, qhlza57j)
+[200 CUP] Inglés, Normal, Cuidada (1) (sv03.5-053, qhlza57j, qhlza57j)
 -------
 Persian [xy11-89] (P, Anesaki Dynamic)
-[160 CUP] Inglés, Normal, Cuidada (2) (xy11-89, 533nuuo5, 533nuuo5)
+[155 CUP] Inglés, Normal, Jugada (1) (xy11-89, 533nuuo5, 533nuuo5)
 -------
 Phantump [sv03-011] (P, Narumi Sato)
 [80 CUP] Inglés, Normal, Cuidada (1) (sv03-011, v5iz6ihi, v5iz6ihi)
@@ -3608,7 +3431,6 @@ Phantump [sv06-012, SV6-006] (P, Katsunori Sato)
 -------
 Phantump [swsh11-016] (P, AKIRA EGAWA)
 [110 CUP] Inglés, Normal, Cuidada (1) (swsh11-016, 1fxrm1x6, 1fxrm1x6)
-[100 CUP] Inglés, Normal, Jugada (1) (swsh11-016, 1fxrm1x6, 1fxrm1x6)
 -------
 Philippe [me04-079] (T, Souichirou Gunjima)
 [150 CUP] Inglés, Normal, Cuidada (3) (me04-079, o8fww2t3, o8fww2t3)
@@ -3616,9 +3438,6 @@ Philippe [me04-079] (T, Souichirou Gunjima)
 Phoebe [swsh5-130] (T, GAME FREAK inc.)
 [150 CUP] Inglés, Normal, Cuidada (1) (swsh5-130, i33tb09y, i33tb09y)
 [120 CUP] Inglés, Normal, Jugada (1) (swsh5-130, i33tb09y, i33tb09y)
--------
-Pidgeot Spirit Link [xy12-81] (T, 5ban Graphics)
-[175 CUP] Inglés, Normal, Cuidada (1) (xy12-81, kin5y8jv, kin5y8jv)
 -------
 Pidove [xy6-78] (P, kirisAki)
 [100 CUP] Portugués, Normal, Cuidada (2) (xy6-78, h417v4y0, h417v4y0)
@@ -3665,12 +3484,6 @@ Pinsir [SV5a-003] (P, HYOGONOSUKE)
 Pinsir [sv08.5-003] (P, Uninori)
 [60 CUP] Inglés, Normal, Cuidada (1) (sv08.5-003, tet0s01x, tet0s01x)
 -------
-Plasma Energy [bw10-91] (E, 5ban Graphics)
-[375 CUP] Inglés, Campeonato (Haruto Kobayashi), Jugada (1) (bw10-91, j529fnw7, nopt1gdq)
--------
-Plasma Energy [bw8-127] (E, 5ban Graphics)
-[250 CUP] Inglés, Normal, Muy jugada (1) (bw8-127, 0g527vq7, 0g527vq7)
--------
 Poké Ball [g1-67] (T, 5ban Graphics)
 [170 CUP] Inglés, Normal, Cuidada (1) (g1-67, h41jqhgf, h41jqhgf)
 -------
@@ -3680,9 +3493,6 @@ Poké Ball [sv01-185] (T, Studio Bora Inc.)
 Poké Ball [swsh12.5-137] (T, Studio Bora Inc.)
 [140 CUP] Inglés, Normal, Jugada (2) (swsh12.5-137, rh9tcjek, rh9tcjek)
 [150 CUP] Inglés, Normal, Cuidada (3) (swsh12.5-137, rh9tcjek, rh9tcjek)
--------
-Poké Ball [swsh3.5-59] (T, Studio Bora Inc.)
-[300 CUP] Inglés, Reverse Holo, Cuidada (1) (swsh3.5-59, 1fe760d0, ivpsqda8)
 -------
 Pokégear 3.0 [sv01-186] (T, Toyste Beach)
 [350 CUP] Portugués, Normal, Jugada (3) (sv01-186, k6a2uk38, k6a2uk38)
@@ -3710,18 +3520,11 @@ Pokémon Center Lady [me01-123] (T, Tomowaka)
 [200 CUP] Inglés, Normal, Cuidada (5) (me01-123, a19mkbqo, a19mkbqo)
 -------
 Pokémon Center Lady [sm115-64] (T, TOKIYA)
-[200 CUP] Inglés, Normal, Cuidada (2) (sm115-64, ej0g1ooc, ej0g1ooc)
--------
-Pokémon Center Lady [swsh1-176] (T, kirisAki)
-[150 CUP] Inglés, Normal, Cuidada (1) (swsh1-176, hi0whn0q, hi0whn0q)
+[200 CUP] Inglés, Normal, Cuidada (1) (sm115-64, ej0g1ooc, ej0g1ooc)
 -------
 Pokémon Center Lady [xy2-93] (T, Maiko Fujiwara)
-[120 CUP] Inglés, Normal, Jugada (2) (xy2-93, 6s0m6kre, 6s0m6kre)
-[150 CUP] Inglés, Normal, Cuidada (2) (xy2-93, 6s0m6kre, 6s0m6kre)
+[125 CUP] Inglés, Normal, Jugada (2) (xy2-93, 6s0m6kre, 6s0m6kre)
 [120 CUP] Portugués, Normal, Jugada (4) (xy2-93, 6s0m6kre, 6s0m6kre)
--------
-Pokémon Circulator [hgss2-81] (T, Hideaki Hakozaki)
-[170 CUP] Inglés, Normal, Jugada (1) (hgss2-81, f1vppn34, f1vppn34)
 -------
 Pokémon Fan Club [xy10-107] (T, Yusuke Ohmura)
 [150 CUP] Inglés, Normal, Cuidada (3) (xy10-107, lo47zbdt, lo47zbdt)
@@ -3746,14 +3549,10 @@ Ponyta [sv03.5-077] (P, Nurikabe)
 Ponyta [sv07-019] (P, Atsushi Furusawa)
 [50 CUP] Portugués, Normal, Jugada (1) (sv07-019, 4l2jysvw, 4l2jysvw)
 -------
-Ponyta [swsh10-021] (P, Jiro Sasumo)
-[80 CUP] Inglés, Normal, Cuidada (1) (swsh10-021, mswvwxpw, mswvwxpw)
--------
 Ponyta [xy2-14] (P, Tomokazu Komiya)
 [300 CUP] Inglés, Normal, Jugada (1) (xy2-14, wn1tbq4z, wn1tbq4z)
 -------
 Popplio [sm1-39] (P, Kouki Saitou)
-[150 CUP] Inglés, Normal, Cuidada (1) (sm1-39, 24zmgbae, 24zmgbae)
 [125 CUP] Inglés, Normal, Jugada (1) (sm1-39, 24zmgbae, 24zmgbae)
 -------
 Porygon [swsh6-116] (P, ryoma uratsuka)
@@ -3779,9 +3578,6 @@ Potion [dp1-118] (T, Shin-ichi Yoshikawa)
 Potion [dp3-127] (T, Shin-ichi Yoshikawa)
 [120 CUP] Inglés, Normal, Muy jugada (1) (dp3-127, 6p7gtzh4, 6p7gtzh4)
 -------
-Potion [ex14-87] (T, Shin-ichi Yoshikawa)
-[125 CUP] Inglés, Normal, Jugada (1) (ex14-87, up3e4wgx, up3e4wgx)
--------
 Potion [sm1-127] (T, Toyste Beach)
 [120 CUP] Español, Normal, Jugada (1) (sm1-127, mvvf7cdy, mvvf7cdy)
 [120 CUP] Inglés, Normal, Jugada (1) (sm1-127, mvvf7cdy, mvvf7cdy)
@@ -3799,14 +3595,8 @@ Potion [swsh12.5-139] (T, Ryo Ueda)
 Potion [swsh3.5-61] (T, Ryo Ueda)
 [140 CUP] Inglés, Normal, Jugada (1) (swsh3.5-61, 0iyaqg79, 0iyaqg79)
 -------
-Potion [tk-ex-m-10] (T, Keiji Kinebuchi)
-[170 CUP] Inglés, Normal, Jugada (1) (tk-ex-m-10, oh1qbh07, oh1qbh07)
--------
 Potion [tk-sm-r-15] (T, Desconocido)
 [150 CUP] Inglés, Normal, Jugada (1) (tk-sm-r-15, f78qb0ml, f78qb0ml)
--------
-Potion [xy0-37] (T, 5ban Graphics)
-[150 CUP] Inglés, Normal, Cuidada (1) (xy0-37, osv5lw0k, osv5lw0k)
 -------
 Potion [xy9-106] (T, 5ban Graphics)
 [150 CUP] Inglés, Normal, Cuidada (1) (xy9-106, ofmef88v, ofmef88v)
@@ -3861,9 +3651,6 @@ Professor Laventon [swsh12-162] (T, Ken Sugimori)
 [150 CUP] Inglés, Normal, Cuidada (3) (swsh12-162, j8862qbs, j8862qbs)
 [120 CUP] Inglés, Normal, Jugada (1) (swsh12-162, j8862qbs, j8862qbs)
 -------
-Professor Oak's Research [ex15-80] (T, Ken Sugimori)
-[600 CUP] Inglés, Normal, Jugada (1) (ex15-80, 0v0rw15v, 0v0rw15v)
--------
 Professor Oak's Visit [dp3-122] (T, Ken Sugimori)
 [70 CUP] Español, Normal, Dañada (1) (dp3-122, 9r9de172, 9r9de172)
 -------
@@ -3891,10 +3678,6 @@ Professor's Research [sv01-189] (T, kirisAki)
 -------
 Professor's Research [sv01-190] (T, kirisAki)
 [250 CUP] Inglés, Normal, Cuidada (13) (sv01-190, 01k0o9op, 01k0o9op)
--------
-Professor's Research [sv04.5-088] (T, kirisAki)
-[350 CUP] Inglés, Holo, Cuidada (1) (sv04.5-088, h22qs00d, 3q1ku4fx)
-[200 CUP] Portugués, Holo, Dañada (1) (sv04.5-088, h22qs00d, 3q1ku4fx)
 -------
 Professor's Research [sv08.5-123] (T, Teeziro)
 [250 CUP] Inglés, Normal, Cuidada (3) (sv08.5-123, 2ghv03f0, 2ghv03f0)
@@ -3925,14 +3708,11 @@ Psychic Energy [sve-005] (E, Desconocido)
 Psychic Energy [sve-013] (E, Desconocido)
 [75 CUP] Inglés, Normal, Cuidada (9) (sve-013, 9vw82wgv, 9vw82wgv)
 -------
-Psychic's Third Eye [xy9-108] (T, Yusuke Ohmura)
-[150 CUP] Inglés, Normal, Cuidada (1) (xy9-108, liaa4fnt, liaa4fnt)
--------
 Psyduck [me02.5-039] (P, Jiro Sasumo)
 [220 CUP] Inglés, Normal, Jugada (1) (me02.5-039, 4e9m78b7, 4e9m78b7)
 -------
 Psyduck [swsh7-24] (P, OKACHEKE)
-[320 CUP] Inglés, Normal, Cuidada (2) (swsh7-24, srg3lrtt, srg3lrtt)
+[320 CUP] Inglés, Normal, Cuidada (1) (swsh7-24, srg3lrtt, srg3lrtt)
 -------
 Pumpkaboo [SV4M-029] (P, saino misaki)
 [175 CUP] Japonés, Normal, Cuidada (1) (SV4M-029, d30xk03z, d30xk03z)
@@ -3942,9 +3722,6 @@ Punk Helmet [me02-092] (T, Studio Bora Inc.)
 -------
 Purugly [SV7-079] (P, Saboteri)
 [100 CUP] Japonés, Normal, Cuidada (1) (SV7-079, nm4lp92h, nm4lp92h)
--------
-Purugly [tk-xy-p-24] (P, Desconocido)
-[150 CUP] Inglés, Normal, Cuidada (1) (tk-xy-p-24, vg0jkvpp, vg0jkvpp)
 -------
 Pyroar [me01-024, M1S-011] (P, KEIICHIRO ITO)
 [120 CUP] Inglés, Normal, Cuidada (3) (me01-024, nff6hr9n, nff6hr9n)
@@ -3957,12 +3734,8 @@ Pyroar [sv08.5-016] (P, Takeshi Nakamura)
 [110 CUP] Inglés, Normal, Cuidada (4) (sv08.5-016, y2387mpi, y2387mpi)
 [100 CUP] Inglés, Normal, Jugada (1) (sv08.5-016, y2387mpi, y2387mpi)
 -------
-Pyukumuku [swsh8-77] (P, Tomokazu Komiya)
-[150 CUP] Inglés, Normal, Jugada (1) (swsh8-77, nzs5cf93, nzs5cf93)
--------
 Quad Stone [swsh12-163] (T, sadaji)
-[250 CUP] Inglés, Reverse Holo, Cuidada (1) (swsh12-163, k7rvodn8, gljk30wt)
-[150 CUP] Inglés, Normal, Jugada (4) (swsh12-163, k7rvodn8, k7rvodn8)
+[150 CUP] Inglés, Normal, Jugada (3) (swsh12-163, k7rvodn8, k7rvodn8)
 -------
 Quilladin [xy8-10] (P, Miki Tanaka)
 [500 CUP] Portugués, Normal, Jugada (1) (xy8-10, t32m2kdo, t32m2kdo)
@@ -3976,17 +3749,11 @@ Raboot [M1L-016] (P, Narumi Sato)
 Rabsca [sv08-014] (P, Masako Tomii)
 [110 CUP] Inglés, Holo, Cuidada (2) (sv08-014, icesabyj, k3cuwp9m)
 -------
-Radiant Greninja [swsh10-046] (P, Souichirou Gunjima)
-[7200 CUP] Inglés, Campeonato (Jesse Parker), Jugada (1) (swsh10-046, j8d6unen, o68yxliu)
--------
 Raichu [SV5M-024] (P, cochi8i)
 [275 CUP] Japonés, Normal, Cuidada (1) (SV5M-024, udgbfl5f, udgbfl5f)
 -------
 Raifort [sv06-161] (T, hncl)
 [150 CUP] Inglés, Normal, Cuidada (2) (sv06-161, vz5jje0c, vz5jje0c)
--------
-Rainbow Energy [xy8-152] (E, 5ban Graphics)
-[400 CUP] Inglés, Normal, Jugada (1) (xy8-152, 8huvdi8b, 8huvdi8b)
 -------
 Ralts [me01-058, M1S-040] (P, Terada Tera)
 [210 CUP] Portugués, Normal, Cuidada (1) (me01-058, tmlhxezw, tmlhxezw)
@@ -3995,11 +3762,8 @@ Ralts [me01-058, M1S-040] (P, Terada Tera)
 Ralts [sv04.5-027] (P, Tika Matsuno)
 [100 CUP] Inglés, Normal, Jugada (1) (sv04.5-027, 0uix01wz, 0uix01wz)
 -------
-Rapid Strike Energy [swsh5-140] (E, Desconocido)
-[300 CUP] Inglés, Normal, Jugada (1) (swsh5-140, ztnvcy7p, ztnvcy7p)
--------
 Rapid Strike Scroll of the Flying Dragon [swsh7-153] (T, 5ban Graphics)
-[120 CUP] Inglés, Normal, Cuidada (4) (swsh7-153, lhjdldrd, lhjdldrd)
+[120 CUP] Inglés, Normal, Cuidada (3) (swsh7-153, lhjdldrd, lhjdldrd)
 -------
 Rapid Strike Scroll of the Skies [swsh6-151] (T, 5ban Graphics)
 [120 CUP] Inglés, Normal, Cuidada (3) (swsh6-151, vx0su0ox, vx0su0ox)
@@ -4009,9 +3773,6 @@ Rapidash [SV9a-014] (P, SIE NANAHARA)
 -------
 Rapidash [xy11-17] (P, Yukiko Baba)
 [125 CUP] Inglés, Normal, Jugada (1) (xy11-17, ywlzdmhk, ywlzdmhk)
--------
-Rare Candy [me01-125] (T, Studio Bora Inc.)
-[350 CUP] Inglés, Reverse Holo, Cuidada (1) (me01-125, 5ham4cue, 28hl7blo)
 -------
 Rare Candy [sv04.5-089] (T, Studio Bora Inc.)
 [250 CUP] Inglés, Normal, Cuidada (25) (sv04.5-089, g34z61qt, g34z61qt)
@@ -4034,7 +3795,6 @@ Reboot Pod [sv05-158] (T, inose yukie)
 -------
 Regenerative Energy [swsh12-168] (E, Desconocido)
 [200 CUP] Inglés, Normal, Cuidada (1) (swsh12-168, yewkyqn5, yewkyqn5)
-[300 CUP] Inglés, Reverse Holo, Cuidada (1) (swsh12-168, yewkyqn5, jhrl0q1u)
 -------
 Registeel ex [me02.5-145] (P, toriyufu)
 [710 CUP] Inglés, Normal, Cuidada (1) (me02.5-145, 80sgyzvm, 80sgyzvm)
@@ -4055,7 +3815,7 @@ Rellor [sv10-024] (P, Toshinao Aoki)
 [140 CUP] Inglés, Reverse Holo, Cuidada (1) (sv10-024, jnln7jt9, mjz057kb)
 -------
 Repeat Ball [xy5-136] (T, Toyste Beach)
-[300 CUP] Inglés, Normal, Jugada (7) (xy5-136, a1c9zqdm, a1c9zqdm)
+[300 CUP] Inglés, Normal, Jugada (6) (xy5-136, a1c9zqdm, a1c9zqdm)
 -------
 Repel [me01-126, M1L-060] (T, Studio Bora Inc.)
 [200 CUP] Inglés, Normal, Cuidada (2) (me01-126, 8pwsk9cv, 8pwsk9cv)
@@ -4070,14 +3830,8 @@ Rescue Board [sv08.5-126] (T, Toyste Beach)
 [300 CUP] Inglés, Normal, Cuidada (6) (sv08.5-126, 6gjx5t7d, 6gjx5t7d)
 [265 CUP] Inglés, Normal, Jugada (1) (sv08.5-126, 6gjx5t7d, 6gjx5t7d)
 -------
-Rescue Energy [hgss4-90] (E, Kent Kanetsuna)
-[500 CUP] Inglés, Normal, Muy jugada (1) (hgss4-90, 2o01si68, 2o01si68)
--------
 Reserved Ticket [xy8-147] (T, Toyste Beach)
-[175 CUP] Inglés, Normal, Jugada (2) (xy8-147, 2l0m9ybi, 2l0m9ybi)
--------
-Revive [xy12-85] (T, Keiji Kinebuchi)
-[120 CUP] Inglés, Normal, Muy jugada (1) (xy12-85, 097gdta6, 097gdta6)
+[175 CUP] Inglés, Normal, Jugada (1) (xy8-147, 2l0m9ybi, 2l0m9ybi)
 -------
 Rhyperior [sv07-076, SV7-052] (P, Mitsuhiro Arita)
 [300 CUP] Inglés, Holo, Cuidada (1) (sv07-076, pu4lpd2y, jtz3bdrz)
@@ -4182,7 +3936,7 @@ Rotom Phone [swsh3.5-64] (T, Ryo Ueda)
 [170 CUP] Inglés, Normal, Jugada (1) (swsh3.5-64, ciky3zp9, ciky3zp9)
 -------
 Rotom ex [me02-029] (P, 5ban Graphics)
-[550 CUP] Inglés, Holo, Cuidada (2) (me02-029, ojk6b02f, ewys03pr)
+[550 CUP] Inglés, Holo, Cuidada (1) (me02-029, ojk6b02f, ewys03pr)
 -------
 Rough Seas [xy5-137] (T, Ryo Ueda)
 [200 CUP] Portugués, Normal, Jugada (1) (xy5-137, yxi6cwcx, yxi6cwcx)
@@ -4245,15 +3999,9 @@ Sacred Ash [sv10-168, M2a-150, SV9a-056] (T, Eske Yoshinob)
 [300 CUP] Japonés, Normal, Jugada (2) (SV9a-056, m52yytcl, m52yytcl)
 [275 CUP] Coreano, Normal, Cuidada (1) (SV9a-056, m52yytcl, m52yytcl)
 -------
-Sacred Ash [xy2-96] (T, PLANETA)
-[4000 CUP] Inglés, Reverse Holo, Jugada (1) (xy2-96, yc8xfwrq, 74dae0lf)
--------
 Sacred Charm [me02-093, M2-075] (T, Toyste Beach)
 [120 CUP] Inglés, Normal, Cuidada (8) (me02-093, 2z44itmk, 2z44itmk)
 [175 CUP] Japonés, Normal, Cuidada (2) (M2-075, sq5ruk9g, sq5ruk9g)
--------
-Sail Fossil [xy3-98] (T, Toyste Beach)
-[170 CUP] Inglés, Normal, Cuidada (1) (xy3-98, 0l05bkb4, 0l05bkb4)
 -------
 Salandit [M3-015] (P, Kazuhisa Uragami)
 [100 CUP] Japonés, Normal, Cuidada (3) (M3-015, kpamx7tl, kpamx7tl)
@@ -4281,9 +4029,6 @@ Salvatore [SV5M-068] (T, Ryuta Fuse)
 Sandshrew [M1L-020] (P, Shinji Kanda)
 [170 CUP] Japonés, Normal, Cuidada (1) (M1L-020, a28emy4u, a28emy4u)
 -------
-Sandshrew [dp2-96] (P, Ken Sugimori)
-[650 CUP] Inglés, Normal, Jugada (1) (dp2-96, z4jcnblt, z4jcnblt)
--------
 Sandy Shocks [sv05-098] (P, DOM)
 [210 CUP] Inglés, Normal, Cuidada (1) (sv05-098, v6dumzrr, v6dumzrr)
 [330 CUP] Inglés, Reverse Holo, Cuidada (1) (sv05-098, v6dumzrr, 5cqek2ru)
@@ -4306,9 +4051,6 @@ Scatterbug [M3-007] (P, OKACHEKE)
 -------
 Scatterbug [SV1V-003] (P, sowsow)
 [80 CUP] Japonés, Normal, Cuidada (1) (SV1V-003, aswc6311, aswc6311)
--------
-Scatterbug [xy1-15] (P, 5ban Graphics)
-[100 CUP] Inglés, Normal, Jugada (1) (xy1-15, n7j6axlq, n7j6axlq)
 -------
 Scatterbug [xy8-13] (P, Sumiyoshi Kizuki)
 [80 CUP] Portugués, Normal, Jugada (1) (xy8-13, 898tghij, 898tghij)
@@ -4428,9 +4170,6 @@ Shellder [xy9-22] (P, Mizue)
 Shellder [xy9-23] (P, Kouki Saitou)
 [120 CUP] Inglés, Normal, Jugada (1) (xy9-23, 9uppwlhj, 9uppwlhj)
 -------
-Shellder δ [ex15-63] (P, Hisao Nakamura)
-[575 CUP] Inglés, Normal, Muy jugada (1) (ex15-63, e2yx3gtw, e2yx3gtw)
--------
 Shellos [sv08-046] (P, Shinya Komatsu)
 [140 CUP] Inglés, Reverse Holo, Cuidada (2) (sv08-046, f19br3n0, usheh3zm)
 [80 CUP] Español, Normal, Cuidada (2) (sv08-046, f19br3n0, f19br3n0)
@@ -4508,9 +4247,6 @@ Single Strike Scroll of the Fanged Dragon [swsh7-158] (T, 5ban Graphics)
 Sinistcha ex [sv06-023] (P, aky CG Works)
 [700 CUP] Inglés, Holo, Cuidada (1) (sv06-023, tnz7ockx, 0ozzi5t9)
 -------
-Sitrus Berry [ex10-91] (T, Ryo Ueda)
-[350 CUP] Inglés, Normal, Jugada (1) (ex10-91, v2zhsn01, v2zhsn01)
--------
 Sizzlipede [me01-029] (P, GIDORA)
 [230 CUP] Inglés, Reverse Holo, Cuidada (1) (me01-029, 46pmhx32, ilh574b0)
 [100 CUP] Inglés, Normal, Cuidada (1) (me01-029, 46pmhx32, 46pmhx32)
@@ -4538,7 +4274,7 @@ Skiddo [xy8-16] (P, Kanako Eo)
 [120 CUP] Portugués, Normal, Jugada (1) (xy8-16, mmkvbvlf, mmkvbvlf)
 -------
 Skull Fossil [dp2-117] (T, Ryo Ueda)
-[200 CUP] Inglés, Normal, Jugada (2) (dp2-117, yt8tawsq, yt8tawsq)
+[200 CUP] Inglés, Normal, Jugada (1) (dp2-117, yt8tawsq, yt8tawsq)
 -------
 Skwovet [SV1V-061] (P, HYOGONOSUKE)
 [125 CUP] Japonés, Normal, Cuidada (1) (SV1V-061, 5oij9gqs, 5oij9gqs)
@@ -4627,7 +4363,7 @@ Smeargle [swsh8-209] (P, Mitsuhiro Arita)
 [120 CUP] Inglés, Normal, Cuidada (1) (swsh8-209, 1j44z51i, 1j44z51i)
 -------
 Smoliv [SV10-010] (P, Yuka Morii)
-[140 CUP] Japonés, Normal, Cuidada (2) (SV10-010, bn48vgla, bn48vgla)
+[140 CUP] Japonés, Normal, Cuidada (1) (SV10-010, bn48vgla, bn48vgla)
 -------
 Smoochum δ [ex15-64] (P, Miki Tanaka)
 [375 CUP] Italiano, Normal, Muy jugada (1) (ex15-64, wbk7fgvh, wbk7fgvh)
@@ -4692,9 +4428,6 @@ Sonia [swsh2-167] (T, Yusuke Ohmura)
 Sophocles [sm3-123] (T, Ken Sugimori)
 [150 CUP] Inglés, Normal, Cuidada (1) (sm3-123, dj0rhvs4, dj0rhvs4)
 -------
-Sparkling Crystal [sv07-142] (T, Toyste Beach)
-[600 CUP] Inglés, Normal, Cuidada (2) (sv07-142, pdnms8lz, pdnms8lz)
--------
 Sparkling Robe [xy3-99] (T, Toyste Beach)
 [200 CUP] Inglés, Normal, Jugada (5) (xy3-99, nqv1bh93, nqv1bh93)
 -------
@@ -4718,7 +4451,7 @@ Spectrier [M2a-080] (P, Taiga Kasai)
 [525 CUP] Japonés, Reverse Holo  (Dusk Ball), Cuidada (1) (M2a-080, ofodfhoz, jupiaxyv)
 -------
 Spectrier [swsh11-081] (P, Narumi Sato)
-[375 CUP] Inglés, Holo (Trick or Trade), Cuidada (2) (swsh11-081, x9fbwaa1, qw908vhr)
+[375 CUP] Inglés, Holo (Trick or Trade), Cuidada (1) (swsh11-081, x9fbwaa1, qw908vhr)
 -------
 Spewpa [M3-008] (P, Ounishi)
 [100 CUP] Japonés, Normal, Cuidada (2) (M3-008, 6y5zqggy, 6y5zqggy)
@@ -4794,9 +4527,6 @@ Starly [swsh9-117] (P, Saya Tsuruta)
 Staryu [M3-020] (P, Takeshi Nakamura)
 [175 CUP] Japonés, Normal, Cuidada (1) (M3-020, qfxu5r0p, qfxu5r0p)
 -------
-Staryu [xy12-30] (P, Keiji Kinebuchi)
-[160 CUP] Inglés, Normal, Cuidada (1) (xy12-30, 60t3ynaj, 60t3ynaj)
--------
 Steenee [SV2P-008] (P, nagimiso)
 [100 CUP] Japonés, Normal, Cuidada (1) (SV2P-008, hu6qcdqb, hu6qcdqb)
 -------
@@ -4814,7 +4544,7 @@ Steven's Skarmory [sv10-142] (P, Nisota Niso)
 [125 CUP] Inglés, Reverse Holo, Cuidada (1) (sv10-142, cg0b483n, dxjvqkx9)
 -------
 Stone Fighting Energy [swsh4-164] (E, Desconocido)
-[300 CUP] Inglés, Normal, Cuidada (4) (swsh4-164, r0t69l40, r0t69l40)
+[300 CUP] Inglés, Normal, Cuidada (3) (swsh4-164, r0t69l40, r0t69l40)
 [270 CUP] Alemán, Normal, Cuidada (1) (swsh4-164, r0t69l40, r0t69l40)
 -------
 Stormy Mountains [swsh7-161] (T, Toyste Beach)
@@ -4895,7 +4625,7 @@ Swadloon [bw2-5] (P, Naoki Saito)
 [210 CUP] Inglés, Normal, Jugada (1) (bw2-5, 0x0ezale, 0x0ezale)
 -------
 Swanna [sv06-140, SV6-089] (P, Susumu Maeya)
-[250 CUP] Inglés, Reverse Holo, Cuidada (2) (sv06-140, 2vwp68ot, k2nyncv2)
+[250 CUP] Inglés, Reverse Holo, Cuidada (1) (sv06-140, 2vwp68ot, k2nyncv2)
 [110 CUP] Japonés, Normal, Cuidada (2) (SV6-089, rontbm8l, rontbm8l)
 -------
 Sweet Honey [swsh10-153] (T, ORBITALLINK Inc.)
@@ -4961,7 +4691,7 @@ Swoobat [sv10.5w-037] (P, Wintr Wandr)
 [175 CUP] Inglés, Normal, Cuidada (1) (sv10.5w-037, 0x0c03gj, 0x0c03gj)
 -------
 Sylveon [xy3-72] (P, 5ban Graphics)
-[9400 CUP] Inglés, Normal, Jugada (2) (xy3-72, tbwajm85, tbwajm85)
+[9400 CUP] Inglés, Normal, Jugada (1) (xy3-72, tbwajm85, tbwajm85)
 -------
 TM Machine [sv10-181] (T, Studio Bora Inc.)
 [175 CUP] Inglés, Normal, Cuidada (1) (sv10-181, 4a3zc1x8, 4a3zc1x8)
@@ -4975,9 +4705,6 @@ Tag Switch [sm11-209] (T, Yoshinobu Saito)
 -------
 Taillow [bw7-112] (P, Ken Sugimori)
 [140 CUP] Inglés, Normal, Jugada (1) (bw7-112, p7gnoovc, p7gnoovc)
--------
-Taillow [swsh4-133] (P, Yuka Morii)
-[175 CUP] Inglés, Normal, Cuidada (1) (swsh4-133, detsd72a, detsd72a)
 -------
 Taillow [xy6-70] (P, Atsuko Nishida)
 [100 CUP] Portugués, Normal, Cuidada (1) (xy6-70, n30i6tcp, n30i6tcp)
@@ -5007,17 +4734,13 @@ Tangela [swsh12.5-004] (P, kurumitsu)
 Tangela [xy5-4] (P, match)
 [100 CUP] Inglés, Normal, Jugada (1) (xy5-4, 09ve61bd, 09ve61bd)
 -------
+Tangrowth [SV5a-002] (P, LINNE)
+[100 CUP] Japonés, Normal, Cuidada (3) (SV5a-002, 8w64h1rn, 8w64h1rn)
+-------
 Tangrowth [me01-007, M1S-002] (P, REND)
 [240 CUP] Inglés, Reverse Holo, Cuidada (1) (me01-007, mm1btyo3, 6xen2r80)
 [120 CUP] Inglés, Normal, Cuidada (2) (me01-007, mm1btyo3, mm1btyo3)
 [100 CUP] Japonés, Normal, Cuidada (1) (M1S-002, zd9bx3i3, zd9bx3i3)
--------
-Tangrowth [sv06-002, SV5a-002] (P, LINNE)
-[190 CUP] Inglés, Reverse Holo, Cuidada (1) (sv06-002, 2exnbsw7, 0yeeccs0)
-[100 CUP] Japonés, Normal, Cuidada (3) (SV5a-002, 8w64h1rn, 8w64h1rn)
--------
-Tangrowth [swsh12.5-005] (P, zig)
-[120 CUP] Inglés, Normal, Muy jugada (1) (swsh12.5-005, 2msuh2my, 2msuh2my)
 -------
 Tapu Koko ex [sv09-051] (P, PLANETA Igarashi)
 [770 CUP] Inglés, Holo, Cuidada (1) (sv09-051, 06fzzxlv, e8ahpub5)
@@ -5071,7 +4794,7 @@ Team Rocket's Ariana [sv10-171] (T, hncl)
 [235 CUP] Portugués, Normal, Cuidada (2) (sv10-171, bybnds0w, bybnds0w)
 -------
 Team Rocket's Articuno [sv10-051] (P, Mitsuhiro Arita)
-[500 CUP] Inglés, Holo, Cuidada (2) (sv10-051, 4tg5bqxu, w1i8fs3k)
+[500 CUP] Inglés, Holo, Cuidada (1) (sv10-051, 4tg5bqxu, w1i8fs3k)
 -------
 Team Rocket's Blipbug [sv10-015, SV10-007] (P, buchi)
 [75 CUP] Inglés, Normal, Cuidada (1) (sv10-015, avng5n1y, avng5n1y)
@@ -5088,7 +4811,7 @@ Team Rocket's Chingling [sv10-085, SV10-041] (P, Mina Nakai)
 [125 CUP] Japonés, Normal, Cuidada (1) (SV10-041, 3o4pet2p, 3o4pet2p)
 -------
 Team Rocket's Crobat ex [sv10-122] (P, 5ban Graphics)
-[680 CUP] Inglés, Holo, Cuidada (2) (sv10-122, kwtkj1nl, 70ec5ndz)
+[680 CUP] Inglés, Holo, Cuidada (1) (sv10-122, kwtkj1nl, 70ec5ndz)
 -------
 Team Rocket's Diglett [M2a-082] (P, Yuriko Akase)
 [100 CUP] Japonés, Normal, Cuidada (2) (M2a-082, h7epdd2t, h7epdd2t)
@@ -5149,7 +4872,7 @@ Team Rocket's Koffing [SV10-069] (P, kodama)
 [130 CUP] Japonés, Normal, Cuidada (2) (SV10-069, l3qanakz, l3qanakz)
 -------
 Team Rocket's Meowth [sv10-149, SV10-078] (P, Megumi Mizutani)
-[200 CUP] Inglés, Reverse Holo, Cuidada (2) (sv10-149, dgzqgrxz, jkdre6tx)
+[200 CUP] Inglés, Reverse Holo, Cuidada (1) (sv10-149, dgzqgrxz, jkdre6tx)
 [125 CUP] Inglés, Normal, Cuidada (1) (sv10-149, dgzqgrxz, dgzqgrxz)
 [125 CUP] Japonés, Normal, Cuidada (3) (SV10-078, 5cqesyt9, 5cqesyt9)
 -------
@@ -5160,11 +4883,8 @@ Team Rocket's Murkrow [sv10-127, SV10-071] (P, Mugi Hamada)
 [135 CUP] Portugués, Normal, Cuidada (2) (sv10-127, ddq0iygb, ddq0iygb)
 [125 CUP] Japonés, Normal, Cuidada (1) (SV10-071, 00w2jmzx, 00w2jmzx)
 -------
-Team Rocket's Nidoking ex [sv10-119] (P, 5ban Graphics)
-[725 CUP] Portugués, Holo, Jugada (1) (sv10-119, jtbgj040, pt70ezmy)
--------
 Team Rocket's Persian ex [sv10-150] (P, 5ban Graphics)
-[800 CUP] Inglés, Holo, Cuidada (3) (sv10-150, wibogj0b, 2oqrf0lf)
+[800 CUP] Inglés, Holo, Cuidada (2) (sv10-150, wibogj0b, 2oqrf0lf)
 -------
 Team Rocket's Petrel [me02.5-207] (T, GOSSAN)
 [350 CUP] Inglés, Normal, Jugada (1) (me02.5-207, svsngj28, svsngj28)
@@ -5226,9 +4946,6 @@ Team Rocket's Watchtower [sv10-180] (T, AYUMI ODASHIMA)
 Team Rocket's Weezing [SV10-070] (P, matazo)
 [115 CUP] Japonés, Normal, Cuidada (1) (SV10-070, virbme69, virbme69)
 -------
-Team Rocket's Wobbuffet [svp-203] (P, Saboteri)
-[6900 CUP] Inglés, Holo, Cuidada (1) (svp-203, 0ioe5yfb, el5mw0ds)
--------
 Team Rocket's Zubat [sv10-120, M2a-099] (P, toi8)
 [175 CUP] Inglés, Reverse Holo, Cuidada (1) (sv10-120, js2610cm, 06k3uf7j)
 [110 CUP] Japonés, Normal, Cuidada (1) (M2a-099, krhjqhkc, krhjqhkc)
@@ -5241,15 +4958,11 @@ Team Star Grunt [sv01-195, SV1S-075] (T, nagimiso)
 Team Star Grunt [sv03-195] (T, nagimiso)
 [150 CUP] Inglés, Normal, Cuidada (1) (sv03-195, z9jtnvpw, z9jtnvpw)
 -------
-Team Yell Towel [swsh4.5-63] (T, Studio Bora Inc.)
-[150 CUP] Inglés, Normal, Cuidada (1) (swsh4.5-63, noi1tqcx, noi1tqcx)
--------
 Technical Machine: Blindside [sv04-176] (T, Studio Bora Inc.)
 [170 CUP] Inglés, Reverse Holo, Jugada (1) (sv04-176, sbmsv7sw, 2b3ne1jx)
 [130 CUP] Inglés, Normal, Jugada (1) (sv04-176, sbmsv7sw, sbmsv7sw)
 -------
-Technical Machine: Devolution [sv04-177, SV8a-161] (T, Studio Bora Inc.)
-[350 CUP] Inglés, Reverse Holo, Jugada (1) (sv04-177, lclijq73, umf7b8n8)
+Technical Machine: Devolution [SV8a-161] (T, Studio Bora Inc.)
 [175 CUP] Japonés, Normal, Cuidada (1) (SV8a-161, c09kaz39, c09kaz39)
 -------
 Technical Machine: Evolution [sv04-178] (T, Studio Bora Inc.)
@@ -5381,30 +5094,22 @@ Togedemaru [sv07-054, SV7-036] (P, Rianti Hidayat)
 Togedemaru [sv09-050] (P, Susumu Maeya)
 [180 CUP] Inglés, Normal, Cuidada (1) (sv09-050, hgbusb9m, hgbusb9m)
 -------
-Togedemaru ex [me02.5-149] (P, 5ban Graphics)
-[780 CUP] Inglés, Holo, Cuidada (1) (me02.5-149, bbgriuov, w2hosotp)
--------
-Togekiss [me02.5-082, M2a-066] (P, Narano)
-[200 CUP] Inglés, Holo, Cuidada (1) (me02.5-082, 5kzr0kvn, cmganoy7)
+Togekiss [M2a-066] (P, Narano)
 [190 CUP] Japonés, Holo, Cuidada (1) (M2a-066, qkf1526p, mvhhmk8n)
 -------
 Togekiss [sv08-072] (P, Narano)
 [260 CUP] Inglés, Holo, Cuidada (1) (sv08-072, am6lo1z0, bnovg7qa)
 -------
-Togetic [me02.5-081, M2a-065] (P, Teeziro)
-[220 CUP] Inglés, Normal, Cuidada (1) (me02.5-081, f2yrfxc2, f2yrfxc2)
+Togetic [M2a-065] (P, Teeziro)
 [210 CUP] Japonés, Normal, Cuidada (1) (M2a-065, mowvn93w, mowvn93w)
 -------
 Togetic [sv03-084] (P, Kyoko Umemoto)
 [175 CUP] Inglés, Normal, Cuidada (1) (sv03-084, pss50f30, pss50f30)
 -------
-Togetic [swsh10-056] (P, Tika Matsuno)
-[175 CUP] Inglés, Normal, Cuidada (1) (swsh10-056, zpcvhv40, zpcvhv40)
--------
 Tool Box [swsh11-168] (T, AYUMI ODASHIMA)
 [230 CUP] Inglés, Reverse Holo, Jugada (2) (swsh11-168, zjhaj4uk, 3uxodld4)
 [200 CUP] Inglés, Reverse Holo, Dañada (1) (swsh11-168, zjhaj4uk, 3uxodld4)
-[150 CUP] Inglés, Normal, Cuidada (3) (swsh11-168, zjhaj4uk, zjhaj4uk)
+[150 CUP] Inglés, Normal, Cuidada (2) (swsh11-168, zjhaj4uk, zjhaj4uk)
 [120 CUP] Español, Normal, Jugada (1) (swsh11-168, zjhaj4uk, zjhaj4uk)
 -------
 Tool Jammer [swsh5-136] (T, inose yukie)
@@ -5416,9 +5121,6 @@ Tool Scrapper [me02.5-212, M2a-151] (T, Studio Bora Inc.)
 -------
 Tool Scrapper [sv10.5w-085] (T, Studio Bora Inc.)
 [170 CUP] Inglés, Normal, Cuidada (1) (sv10.5w-085, yr0iz5w1, yr0iz5w1)
--------
-Tool Scrapper [swsh2-168] (T, Studio Bora Inc.)
-[150 CUP] Inglés, Normal, Jugada (1) (swsh2-168, 1nf03ql2, 1nf03ql2)
 -------
 Torchic [xy3-12] (P, Sanosuke Sakuma)
 [155 CUP] Inglés, Normal, Jugada (1) (xy3-12, w87wxbpq, w87wxbpq)
@@ -5454,9 +5156,6 @@ Town Store [sv03-196] (T, Oswaldo KATO)
 Toxel [mep-078] (P, Mina Nakai)
 [1500 CUP] Inglés, Cosmos Holo, Cuidada (1) (mep-078, slxk0de5, 2bwptmoq)
 -------
-Toxel [swsh8-106] (P, kodama)
-[300 CUP] Inglés, Reverse Holo, Cuidada (1) (swsh8-106, mbfir15s, bpwae1y6)
--------
 Tranquill [sv05-134] (P, Pani Kobayashi)
 [170 CUP] Inglés, Reverse Holo, Cuidada (1) (sv05-134, 9rsgaq0c, 2uzwcd32)
 -------
@@ -5487,7 +5186,7 @@ Trevor [xyp-XY33] (T, Ken Sugimori)
 [3400 CUP] Inglés, Normal, Jugada (1) (xyp-XY33, 0pwbhgbb, 0pwbhgbb)
 -------
 Trick Shovel [xy2-98] (T, PLANETA)
-[175 CUP] Inglés, Normal, Jugada (2) (xy2-98, lfljint2, lfljint2)
+[175 CUP] Inglés, Normal, Jugada (1) (xy2-98, lfljint2, lfljint2)
 -------
 Tropius [SV1a-001] (P, Taira Akitsu)
 [80 CUP] Japonés, Normal, Cuidada (1) (SV1a-001, izngct00, izngct00)
@@ -5542,11 +5241,8 @@ Ultra Ball [sv04.5-091] (T, Ayaka Yoshida)
 [250 CUP] Inglés, Normal, Jugada (2) (sv04.5-091, d94nintr, d94nintr)
 -------
 Ultra Ball [swsh12.5-146] (T, Amelicart)
-[330 CUP] Inglés, Normal, Cuidada (26) (swsh12.5-146, rlx9ut1w, rlx9ut1w)
+[330 CUP] Inglés, Normal, Cuidada (25) (swsh12.5-146, rlx9ut1w, rlx9ut1w)
 [375 CUP] Español, Normal, Cuidada (1) (swsh12.5-146, rlx9ut1w, rlx9ut1w)
--------
-Ultra Ball [swsh9-150] (T, sadaji)
-[275 CUP] Inglés, Normal, Cuidada (1) (swsh9-150, 9ncpsevb, 9ncpsevb)
 -------
 Unfezant [sv05-135] (P, Anesaki Dynamic)
 [120 CUP] Inglés, Normal, Cuidada (1) (sv05-135, 33l295xr, 33l295xr)
@@ -5567,7 +5263,7 @@ Ursaring [xy8-122] (P, 5ban Graphics)
 [175 CUP] Inglés, Normal, Jugada (1) (xy8-122, n0w5fglj, n0w5fglj)
 -------
 Veluza ex [sv09-043] (P, 5ban Graphics)
-[550 CUP] Inglés, Holo, Cuidada (1) (sv09-043, l703mkyt, g46991id)
+[550 CUP] Inglés, Holo, Cuidada (2) (sv09-043, l703mkyt, g46991id)
 -------
 Venonat [sv03.5-048] (P, Kagemaru Himeno)
 [120 CUP] Inglés, Normal, Cuidada (1) (sv03.5-048, m2gb5qaj, m2gb5qaj)
@@ -5575,9 +5271,6 @@ Venonat [sv03.5-048] (P, Kagemaru Himeno)
 -------
 Venonat [swsh12-001] (P, Sekio)
 [70 CUP] Inglés, Normal, Jugada (1) (swsh12-001, gft0zk3s, gft0zk3s)
--------
-Venusaur Spirit Link [xy12-89] (T, 5ban Graphics)
-[300 CUP] Inglés, Normal, Cuidada (1) (xy12-89, 1mqooy26, 1mqooy26)
 -------
 Vileplume [M2-003] (P, Shibuzoh.)
 [140 CUP] Japonés, Normal, Cuidada (2) (M2-003, 300kv4ys, 300kv4ys)
@@ -5596,9 +5289,6 @@ Vivillon [sv08-007] (P, Amelicart)
 -------
 Volbeat [SV6-004] (P, Orca)
 [90 CUP] Japonés, Normal, Cuidada (2) (SV6-004, vhqx0jm7, vhqx0jm7)
--------
-Volcanion ex [sv09-031] (P, 5ban Graphics)
-[775 CUP] Inglés, Holo, Cuidada (1) (sv09-031, ke7qzecs, vcqh5pqn)
 -------
 Volcarona [sv03-041] (P, Yukiko Baba)
 [230 CUP] Inglés, Reverse Holo, Cuidada (1) (sv03-041, a6a456r0, 3z27xtm5)
@@ -5651,14 +5341,8 @@ Weeding Gloves [swsh6-155] (T, Toyste Beach)
 [100 CUP] Inglés, Normal, Jugada (1) (swsh6-155, 6x4uk1k7, 6x4uk1k7)
 [120 CUP] Inglés, Normal, Cuidada (2) (swsh6-155, 6x4uk1k7, 6x4uk1k7)
 -------
-Weedle [me04-001] (P, sowsow)
-[240 CUP] Inglés, Reverse Holo, Cuidada (1) (me04-001, vi9yp255, yqhwtc0j)
--------
 Weedle [sm4-1] (P, Yukiko Baba)
 [140 CUP] Inglés, Normal, Jugada (1) (sm4-1, 59ypkveu, 59ypkveu)
--------
-Weedle [swsh4-1] (P, sui)
-[60 CUP] Inglés, Normal, Cuidada (1) (swsh4-1, i392ws84, i392ws84)
 -------
 Wela Volcano Park [sm7.5-63] (T, 5ban Graphics)
 [750 CUP] Inglés, Reverse Holo, Jugada (1) (sm7.5-63, 453ty8wt, osp3lf6n)
@@ -5681,9 +5365,6 @@ Whimsicott [xy7-56] (P, Atsuko Nishida)
 -------
 Whismur [SV4K-055] (P, sui)
 [75 CUP] Japonés, Normal, Cuidada (1) (SV4K-055, o55man6u, o55man6u)
--------
-Whismur [bw8-105] (P, Midori Harada)
-[120 CUP] Inglés, Normal, Jugada (1) (bw8-105, b755zb0p, b755zb0p)
 -------
 Wigglytuff [me02-077, M2-065] (P, Naoyo Kimura)
 [120 CUP] Inglés, Normal, Cuidada (1) (me02-077, xrzt5l7w, xrzt5l7w)
@@ -5720,7 +5401,7 @@ Wo-Chien [sv08-015] (P, danciao)
 [300 CUP] Inglés, Reverse Holo, Cuidada (1) (sv08-015, pv27i30e, bb0t36n1)
 -------
 Wobbuffet [swsh7-66] (P, Anesaki Dynamic)
-[140 CUP] Inglés, Normal, Cuidada (2) (swsh7-66, skt1gckd, skt1gckd)
+[140 CUP] Inglés, Normal, Cuidada (1) (swsh7-66, skt1gckd, skt1gckd)
 -------
 Wondrous Patch [me02-094] (T, Studio Bora Inc.)
 [200 CUP] Inglés, Normal, Cuidada (5) (me02-094, efvy8fmc, efvy8fmc)
@@ -5746,9 +5427,6 @@ Wugtrio [sv03-059] (P, Akira Komayama)
 -------
 Wugtrio [sv04-053] (P, Kouki Saitou)
 [100 CUP] Inglés, Normal, Cuidada (2) (sv04-053, 8hqc0474, 8hqc0474)
--------
-Wugtrio ex [sv05-060] (P, 5ban Graphics)
-[800 CUP] Español, Holo, Cuidada (1) (sv05-060, 0g1k14l2, 6qmwi8hd)
 -------
 Wurmple [swsh11-006] (P, ryoma uratsuka)
 [100 CUP] Inglés, Normal, Cuidada (2) (swsh11-006, 7lj5te2n, 7lj5te2n)
@@ -5796,9 +5474,6 @@ Yanmega [swsh10-007] (P, Masakazu Fukuda)
 -------
 Yanmega [xy4-4] (P, Mitsuhiro Arita)
 [250 CUP] Inglés, Normal, Jugada (1) (xy4-4, e98wqp25, e98wqp25)
--------
-Yanmega ex [sv10-003] (P, takuyoa)
-[600 CUP] Inglés, Holo, Cuidada (1) (sv10-003, zizvwq3j, jg3xaej0)
 -------
 Yell Horn [swsh3-173] (T, 5ban Graphics)
 [175 CUP] Inglés, Normal, Cuidada (1) (swsh3-173, t0az4zvc, t0az4zvc)
