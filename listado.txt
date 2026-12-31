@@ -336,9 +336,6 @@ Big Air Balloon [sv03.5-155] (T, Toyste Beach)
 Big Malasada [sm1-114] (T, 5ban Graphics)
 [200 CUP] Inglés, Normal, Cuidada (2) (sm1-114, brr1rqn5, brr1rqn5)
 -------
-Bill's Transfer [sv03.5-156] (T, GIDORA)
-[200 CUP] Inglés, Normal, Cuidada (1) (sv03.5-156, 2g0a0s18, 2g0a0s18)
--------
 Billy & O'Nare [sv09-142] (T, Sanosuke Sakuma)
 [150 CUP] Inglés, Normal, Cuidada (2) (sv09-142, 3g6n9064, 3g6n9064)
 -------
@@ -450,7 +447,6 @@ Brionne [sm1-40] (P, Saya Tsuruta)
 [200 CUP] Inglés, Normal, Jugada (1) (sm1-40, jbt51m4b, jbt51m4b)
 -------
 Brock's Scouting [sv09-146] (T, Teeziro)
-[275 CUP] Inglés, Normal, Cuidada (1) (sv09-146, iyr8sa5t, iyr8sa5t)
 [210 CUP] Inglés, Normal, Jugada (3) (sv09-146, iyr8sa5t, iyr8sa5t)
 -------
 Brooklet Hill [sm2-120] (T, 5ban Graphics)
@@ -1287,7 +1283,7 @@ Energy Recycler [sv10-164] (T, Toyste Beach)
 [120 CUP] Inglés, Normal, Muy jugada (1) (sv10-164, ogs79dx1, ogs79dx1)
 -------
 Energy Retrieval [sm1-116] (T, Toyste Beach)
-[160 CUP] Inglés, Normal, Jugada (2) (sm1-116, wmun80io, wmun80io)
+[160 CUP] Inglés, Normal, Jugada (1) (sm1-116, wmun80io, wmun80io)
 -------
 Energy Retrieval [sv01-171] (T, Studio Bora Inc.)
 [200 CUP] Inglés, Normal, Jugada (1) (sv01-171, lqnzep7o, lqnzep7o)
@@ -2284,7 +2280,7 @@ Inteleon [me01-041, M1S-023] (P, akagi)
 -------
 Iono [sv02-185] (T, Sanosuke Sakuma)
 [320 CUP] Inglés, Normal, Jugada (1) (sv02-185, f6ruk12c, f6ruk12c)
-[350 CUP] Inglés, Normal, Cuidada (45) (sv02-185, f6ruk12c, f6ruk12c)
+[350 CUP] Inglés, Normal, Cuidada (44) (sv02-185, f6ruk12c, f6ruk12c)
 [400 CUP] Portugués, Reverse Holo, Jugada (1) (sv02-185, f6ruk12c, i0mx9pwl)
 -------
 Iono [sv04.5-080] (T, Sanosuke Sakuma)
@@ -2829,7 +2825,7 @@ Mega Latias ex [M1S-049] (P, 5ban Graphics)
 [680 CUP] Japonés, Normal, Cuidada (1) (M1S-049, erjkvh4f, erjkvh4f)
 -------
 Mega Signal [me01-121, M1S-058] (T, inose yukie)
-[250 CUP] Inglés, Normal, Cuidada (27) (me01-121, z9h504k5, z9h504k5)
+[250 CUP] Inglés, Normal, Cuidada (26) (me01-121, z9h504k5, z9h504k5)
 [230 CUP] Japonés, Normal, Cuidada (2) (M1S-058, b470owxh, b470owxh)
 -------
 Mega Zygarde ex [me03-047] (P, takuyoa)
@@ -3398,12 +3394,6 @@ Phoebe [swsh5-130] (T, GAME FREAK inc.)
 -------
 Pidove [xy6-78] (P, kirisAki)
 [100 CUP] Portugués, Normal, Cuidada (2) (xy6-78, h417v4y0, h417v4y0)
--------
-Pikachu [sv02-062] (P, OKACHEKE)
-[240 CUP] Inglés, Normal, Cuidada (1) (sv02-062, eb55xd04, eb55xd04)
--------
-Pikachu [swsh7-49] (P, chibi)
-[3200 CUP] Inglés, Normal (Trick or Trade), Cuidada (2) (swsh7-49, vivbc2s7, obqxljxm)
 -------
 Pikipek [sm1-106] (P, Shin Nagasawa)
 [100 CUP] Inglés, Normal, Cuidada (3) (sm1-106, asuq0574, asuq0574)
