@@ -5277,6 +5277,9 @@ Welcoming Lantern [swsh6-156] (T, Studio Bora Inc.)
 Wellspring Mask Ogerpon [SV9a-033] (P, rika)
 [70 CUP] Japonés, Normal, Cuidada (1) (SV9a-033, jqgsetxu, jqgsetxu)
 -------
+Wellspring Mask Ogerpon ex [sv06-064] (P, 5ban Graphics)
+[2500 CUP] Portugués, Holo (Player Rewards), Cuidada (1) (sv06-064, an8o6x26, bnbp60qy)
+-------
 Whimsicott [sv05-015] (P, Mizue)
 [140 CUP] Inglés, Holo, Cuidada (1) (sv05-015, k7kdvziy, 9cshuk0c)
 -------
